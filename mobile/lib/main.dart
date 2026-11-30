@@ -22,10 +22,10 @@ class MedQuoraApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF287C76),
-          surface: const Color(0xFFF5F7F8),
+          seedColor: const Color(0xFFC66B45),
+          surface: const Color(0xFFFAF5EF),
         ),
-        scaffoldBackgroundColor: const Color(0xFFF5F7F8),
+        scaffoldBackgroundColor: const Color(0xFFFAF5EF),
         useMaterial3: true,
       ),
       home: const StudyAppPage(),
@@ -59,7 +59,7 @@ class _StudyAppPageState extends State<StudyAppPage> {
 
   Future<void> _initializeWebView() async {
     await _controller.setJavaScriptMode(JavaScriptMode.unrestricted);
-    await _controller.setBackgroundColor(const Color(0xFFF5F7F8));
+    await _controller.setBackgroundColor(const Color(0xFFFAF5EF));
     await _controller.addJavaScriptChannel(
       'MedQuoraWidget',
       onMessageReceived: _handleWidgetMessage,
@@ -169,12 +169,12 @@ class _StudyAppPageState extends State<StudyAppPage> {
               if (_isLoading && _loadError == null)
                 const Center(
                   child: CircularProgressIndicator(
-                    color: Color(0xFF287C76),
+                    color: Color(0xFFC66B45),
                   ),
                 ),
               if (_loadError case final error?)
                 ColoredBox(
-                  color: const Color(0xFFF5F7F8),
+                  color: const Color(0xFFFAF5EF),
                   child: Center(
                     child: Padding(
                       padding: const EdgeInsets.all(28),
@@ -183,15 +183,15 @@ class _StudyAppPageState extends State<StudyAppPage> {
                         children: [
                           const Icon(
                             Icons.wifi_off_rounded,
-                            color: Color(0xFF287C76),
+                            color: Color(0xFFC66B45),
                             size: 40,
                           ),
                           const SizedBox(height: 16),
                           const Text(
                             'MedQuora could not open',
                             style: TextStyle(
-                              color: Color(0xFF1B2832),
-                              fontSize: 18,
+                              color: Color(0xFF352A24),
+                              fontSize: 20,
                               fontWeight: FontWeight.w700,
                             ),
                           ),
@@ -200,8 +200,8 @@ class _StudyAppPageState extends State<StudyAppPage> {
                             error,
                             textAlign: TextAlign.center,
                             style: const TextStyle(
-                              color: Color(0xFF78838B),
-                              fontSize: 13,
+                              color: Color(0xFF806B5F),
+                              fontSize: 15,
                             ),
                           ),
                           const SizedBox(height: 20),

@@ -21,6 +21,7 @@ const courses = [
 ];
 
 const STORAGE_KEY = "dosepath-study-state-v2";
+const RELEASES_URL = "https://github.com/Pinluna/MedQuora/releases";
 const WEEKLY_GOAL = 20;
 const BOARD_EXAM_QUESTION_COUNT = 60;
 const BOARD_EXAM_MINUTES = 60;
@@ -768,6 +769,15 @@ notificationButton.addEventListener("click", () => {
   startSession("due");
   setActiveNavigation("practice");
   closeSidebar();
+});
+
+document.querySelector("#check-update")?.addEventListener("click", () => {
+  try {
+    const opened = window.open(RELEASES_URL, "_blank", "noopener,noreferrer");
+    if (!opened) window.location.href = RELEASES_URL;
+  } catch {
+    window.location.href = RELEASES_URL;
+  }
 });
 
 browsePathsButton.addEventListener("click", (event) => {

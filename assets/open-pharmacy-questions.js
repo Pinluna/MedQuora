@@ -55483,7 +55483,7 @@ window.OpenPharmacyQuestions = [
     "id": "scribd-paper-2-007",
     "objective": "scribd-paper-2-007",
     "course": "paper-2",
-    "topic": "Stage 1 · Clinical Pharmacy · Isomerism and stereochemistry",
+    "topic": "Stage 1 · Organic Chemistry · Isomerism and stereochemistry",
     "paper": "paper-2",
     "examTopic": "clinical pharmacy",
     "prompt": "The following are the mandatory records to be kept by pharmacists except",
@@ -55516,9 +55516,9 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "See open-pharmacy-license.txt",
     "stage": "stage-1",
-    "subject": "s1p2-clinical",
-    "subjectTitle": "Clinical Pharmacy",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-organic",
+    "subjectTitle": "Organic Chemistry",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
       "s1p1-organic-isomerism"
     ],
@@ -56102,7 +56102,7 @@ window.OpenPharmacyQuestions = [
     "id": "scribd-paper-2-033",
     "objective": "scribd-paper-2-033",
     "course": "paper-2",
-    "topic": "Stage 1 · Clinical Pharmacy · Isomerism and stereochemistry",
+    "topic": "Stage 1 · Organic Chemistry · Isomerism and stereochemistry",
     "paper": "paper-2",
     "examTopic": "clinical pharmacy",
     "prompt": "Which of the following poisons require to be specially labeled for transport?",
@@ -56135,9 +56135,9 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "See open-pharmacy-license.txt",
     "stage": "stage-1",
-    "subject": "s1p2-clinical",
-    "subjectTitle": "Clinical Pharmacy",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-organic",
+    "subjectTitle": "Organic Chemistry",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
       "s1p1-organic-isomerism",
       "s1p2-pharm-toxicology"
@@ -67962,8 +67962,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "oep-ke-keph-pharmacy-045",
     "objective": "oep-ke-keph-pharmacy-045",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmaceutics · Bioavailability and modified release",
     "prompt": "Which of the following is the correct order of the major routes when ranking by typical speed of onset, from fastest to slowest?",
     "options": [
       [
@@ -67992,7 +67992,7 @@ window.OpenPharmacyQuestions = [
     },
     "source": "OpenExamPrep",
     "sourceUrl": "https://open-exam-prep.com/practice/ke-keph-pharmacy",
-    "paper": "paper-2",
+    "paper": "paper-1",
     "examTopic": "pharmaceutics",
     "answerBasis": "source key",
     "regions": [
@@ -68004,9 +68004,9 @@ window.OpenPharmacyQuestions = [
     "subjectTitle": "Pharmaceutics",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharmaceutics-biopharmaceutics"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Bioavailability and modified release"
   },
   {
     "id": "oep-ke-keph-pharmacy-046",
@@ -68110,8 +68110,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "oep-ke-keph-pharmacy-048",
     "objective": "oep-ke-keph-pharmacy-048",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmaceutics · Prescription processing and calculations",
     "prompt": "How many 250 mg capsules are needed to supply a patient taking 500 mg three times daily for 7 days?",
     "options": [
       [
@@ -68140,7 +68140,7 @@ window.OpenPharmacyQuestions = [
     },
     "source": "OpenExamPrep",
     "sourceUrl": "https://open-exam-prep.com/practice/ke-keph-pharmacy",
-    "paper": "paper-2",
+    "paper": "paper-1",
     "examTopic": "pharmaceutics",
     "answerBasis": "source key",
     "regions": [
@@ -68152,9 +68152,9 @@ window.OpenPharmacyQuestions = [
     "subjectTitle": "Pharmaceutics",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharmaceutics-calculations"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Prescription processing and calculations"
   },
   {
     "id": "oep-ke-keph-pharmacy-049",
@@ -68391,7 +68391,7 @@ window.OpenPharmacyQuestions = [
     "id": "scribd-paper-2-014",
     "objective": "scribd-paper-2-014",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Clinical chemistry laboratory and specimens",
+    "topic": "Stage 1 · General Pathology, Haematology, Clinical Chemistry · Clinical chemistry laboratory and specimens",
     "paper": "paper-2",
     "examTopic": "pharmaceutics",
     "prompt": "With respect to storage of pharmaceuticals, Kenya falls under climatic zone",
@@ -68424,9 +68424,9 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "See open-pharmacy-license.txt",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-pathology",
+    "subjectTitle": "General Pathology, Haematology, Clinical Chemistry",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
       "s1p1-path-clinical-lab"
     ],
@@ -68436,7 +68436,7 @@ window.OpenPharmacyQuestions = [
     "id": "scribd-paper-2-015",
     "objective": "scribd-paper-2-015",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Toxicology and anaesthetics",
+    "topic": "Stage 1 · Pharmacology · Toxicology and anaesthetics",
     "paper": "paper-2",
     "examTopic": "pharmaceutics",
     "prompt": "The study report that is not a requirement for an application for registration of a generic drug in Kenya is",
@@ -68469,8 +68469,8 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "See open-pharmacy-license.txt",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
       "s1p2-pharm-toxicology"
@@ -69329,7 +69329,7 @@ window.OpenPharmacyQuestions = [
     "id": "scribd-paper-2-085",
     "objective": "scribd-paper-2-085",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Functional group interconversion",
+    "topic": "Stage 1 · Organic Chemistry · Functional group interconversion",
     "paper": "paper-2",
     "examTopic": "pharmaceutics",
     "prompt": "The following are ingredients in calamine lotion B.P. except",
@@ -69362,9 +69362,9 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "See open-pharmacy-license.txt",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-organic",
+    "subjectTitle": "Organic Chemistry",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
       "s1p1-organic-functional-groups"
     ],
@@ -69510,7 +69510,7 @@ window.OpenPharmacyQuestions = [
     "id": "scribd-paper-2-089",
     "objective": "scribd-paper-2-089",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Biomolecules, water, acids and bases",
+    "topic": "Stage 1 · Biochemistry and Molecular Biology · Biomolecules, water, acids and bases",
     "paper": "paper-2",
     "examTopic": "pharmaceutics",
     "prompt": "The label on a bottle of ampicillin syrup indicates that 92 ml of water should be added to make 100ml of syrup. How much water should be added to make 130ml of syrup?",
@@ -69543,9 +69543,9 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "See open-pharmacy-license.txt",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-biochem",
+    "subjectTitle": "Biochemistry and Molecular Biology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
       "s1p1-biochem-biomolecules"
     ],
@@ -70012,7 +70012,7 @@ window.OpenPharmacyQuestions = [
     "id": "medmcqa-78c840a3-5ead-4b96-97b6-6b99a2b98f9b-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "topic": "Stage 2 · Community Pharmacy Practice · Patient care, vaccination and devices",
     "prompt": "You are the medical officer in charge of the immunisation programme at a sub-centre and you are informed by the local ASHA worker that one of the children who was immunised has has been dizzy. On fuher investigation it was confirmed that the symptoms were due to anxiety of pain of the injection and not as a result of the vaccine. You would consider the incidence as:",
     "options": [
       [
@@ -70036,7 +70036,7 @@ window.OpenPharmacyQuestions = [
     "explanation": "The following are the adverse effect following immunisation: Vaccine reaction - Here the event is caused by the inherent propeies of the vaccine when given correctly. Programme error - In this case the event is as a result of error in preparation, handling or administration of the vaccine. Coincidental - The event after immunisation is not caused by the vaccine but by a chance association. Injection reaction - The anxiety of the pain an injection itself may cause hyperventilation, dizziness etc. This is not a result of the vaccine and is called injection reaction. Ref: Park, 21st Edition, Page 103, 107.",
     "rationales": {},
     "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "examTopic": "stage-2",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70044,20 +70044,20 @@ window.OpenPharmacyQuestions = [
       "IN"
     ],
     "license": "Apache-2.0",
-    "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "stage": "stage-2",
+    "subject": "s2p1-community",
+    "subjectTitle": "Community Pharmacy Practice",
+    "paperTitle": "Paper I: Pharmacy Practice",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s2p1-community-care"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Patient care, vaccination and devices"
   },
   {
     "id": "medmcqa-82f52bd9-9d86-4880-bd37-5e126fc39c3f",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · General Pathology, Haematology, Clinical Chemistry · Wound healing, neoplasms and disease",
     "prompt": "A tumor has the following characteristic retrobulbar location within the muscle cone, well defined capsule, presents with slowly progressive proptosis, easily resectable, occurs most commonly in the 2nd to 4th decade. Most likely diagnosis is -",
     "options": [
       [
@@ -70080,8 +70080,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "Ref: Clinical ophthalmology 5th/e p.670 *Cavernous hemangioma is the most common benign, intraconal tumor in adults. *Hemangiopericytoma is also retrobulbar intraconal lesion found in adults but is a rare tumor. Moreover owing to its tendency to invade the adjacent tissues, its margins are less distinct than cavernous hemangioma. *Rest 2 options i.e. Dermoid and Capillary hemangioma are primarily extraconal lesions.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pathology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70090,19 +70090,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-pathology",
+    "subjectTitle": "General Pathology, Haematology, Clinical Chemistry",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-path-neoplasia"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Wound healing, neoplasms and disease"
   },
   {
     "id": "medmcqa-4aba0ab7-8db0-4de7-99be-fdf787ed3f0c-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Microbiology, Parasitology and Immunology · Mycology and antifungal drugs",
     "prompt": "The capsule of cryptococcus neoformans in a CSF sample is best seen by -",
     "options": [
       [
@@ -70125,8 +70125,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "Cryptococcus is the capsulated yeast. Among the given staining techniques, India ink preparation is the best staining technique used for demonstration of capsule (negative staining) - sensitivity of the technique: 60–75%. Other capsular staining techniques are: 10% Nigrosin staining Modified India ink preparation with 2% chromium mercury Alcian blue staining Methanamine silver and Periodic acid- Schiff – used for tissue sample. Sensitivity of various diagnostic tests- Harrison 18/e p1652 Cryptococcal antigen detection in CSF—90% Blood culture: 10—30% in non-HIV patients and 60% in HIV patients Sputum culture: 10% Sputum antigen detection: 30%",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "microbiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70135,19 +70135,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-microbiology",
+    "subjectTitle": "Medical Microbiology, Parasitology and Immunology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-mycology"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Mycology and antifungal drugs"
   },
   {
     "id": "medmcqa-e3918480-8802-495e-aa17-aa50e6c170f3",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Drug use in special populations",
     "prompt": "In a lady at 32 weeks pregnancy is given an injection of dexamethasone to prevent which of the following in the newborn ?",
     "options": [
       [
@@ -70170,8 +70170,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Source answer key: A. Respiratory Distress Syndrome. The lung maturity occurs at 34 weeks of gestation and this is ceified by checking the L:S ratio which should be > 2:1 or appearance of Phosphatidyl glycerol in the amniotic fluid. Maternal administration of coicosteroid is advocated where the pregnancy is less than 34 weeks. This helps in fetal lung maturation so that the incidence of RDS, Intra Ventricular Hemorrhage , Necrotising Enterocolitis , and Patent Ductus Aeriosus are minimized. Respiratory distress of newborn often results in multiple debility in the fetus if not prevented.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70180,19 +70180,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-special-populations"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Drug use in special populations"
   },
   {
     "id": "medmcqa-87838c60-742c-41dd-a7a5-b9ebed645883-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Physiology · Integumentary, immune, endocrine and reproductive physiology",
     "prompt": "If a normal individual receives an insulin injection that lowers plasma glucose to 30 mg/dl, which of the following hormones will NOT be released?",
     "options": [
       [
@@ -70215,8 +70215,8 @@ window.OpenPharmacyQuestions = [
     "answer": "D",
     "explanation": "Source answer key: D. Aldosterone. Source answer key: Growth hormone.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "physiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70225,13 +70225,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-physiology",
+    "subjectTitle": "Medical Physiology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-physiology-integumentary"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Integumentary, immune, endocrine and reproductive physiology"
   },
   {
     "id": "medmcqa-f2e06a80-f118-4bcd-9592-8097538ae461-pharmaceutics",
@@ -70279,8 +70279,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-b0547567-2eb8-46d4-94d8-9ffc26815626",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Gastrointestinal and musculoskeletal systems",
     "prompt": "Which of the following muscle relaxants causes maximal pain on injection –",
     "options": [
       [
@@ -70303,8 +70303,8 @@ window.OpenPharmacyQuestions = [
     "answer": "C",
     "explanation": "Pain during injection is an important and common feature of Rocuronium Injection.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70313,13 +70313,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-systems-gi-msk"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Gastrointestinal and musculoskeletal systems"
   },
   {
     "id": "medmcqa-d5e2056a-069f-40e4-b271-22dae50998dd",
@@ -70367,8 +70367,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-c5e38b06-c1a5-4b15-a1f6-15c60046906a-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Microbiology, Parasitology and Immunology · Zoonotic and specialized bacteria",
     "prompt": "Polypeptide capsule is seen in",
     "options": [
       [
@@ -70391,8 +70391,8 @@ window.OpenPharmacyQuestions = [
     "answer": "D",
     "explanation": "Source answer key: D. Bacillus anthracis. Source answer key: Staphylococcus aureus.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "microbiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70401,19 +70401,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-microbiology",
+    "subjectTitle": "Medical Microbiology, Parasitology and Immunology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-micro-zoonotic"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Zoonotic and specialized bacteria"
   },
   {
     "id": "medmcqa-33d60b9b-c221-4993-be25-faaeef829d8a-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Microbiology, Parasitology and Immunology · Mycology and antifungal drugs",
     "prompt": "The yeast which shows thick gelatinous capsule and positive for mucicarmine is",
     "options": [
       [
@@ -70436,8 +70436,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Source answer key: A. Cryptococcus neoformans. Source answer key: Paracoccidiomycosis.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "microbiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70446,19 +70446,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-microbiology",
+    "subjectTitle": "Medical Microbiology, Parasitology and Immunology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-mycology"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Mycology and antifungal drugs"
   },
   {
     "id": "medmcqa-17b2a788-0342-4b41-b506-ae1957474ad2",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · General Pathology, Haematology, Clinical Chemistry · Wound healing, neoplasms and disease",
     "prompt": "An orbital tumor has the following characteristics: Retrobulbar location within the muscle cone, well defined capsule, presents with slowly progressive proptosis, easily resectable, occurs most commonly in the 2\" to 4th decade. The diagnosis is:",
     "options": [
       [
@@ -70481,8 +70481,8 @@ window.OpenPharmacyQuestions = [
     "answer": "D",
     "explanation": "Cavernous hemangioma Cavernous hemangioma is the most common benign, intraconal tumor in adults. Hemangiopericytoma is also retro bulbar intraconal lesion. found in adults but is a rare tumor. Moreover owing to its tendency to invade the adjacent tissues, its margins are less distinct than cavernous hemangioma. Rest 2 options i.e. Dermoid and Capillary hemangiomas are primarily extraconal lesions. Cavernous hemangioma Cavernous hemangioma is the most common orbital vascular tumor in adults. Patients are typically middle aged (2nd to 4th decade) Present with slowly progressive painless proptosis Mostly its intraconal (>80%) but may also be extraconal. Cavernous hetnangiomas possess a distinct…",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pathology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70491,13 +70491,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-pathology",
+    "subjectTitle": "General Pathology, Haematology, Clinical Chemistry",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-path-neoplasia"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Wound healing, neoplasms and disease"
   },
   {
     "id": "medmcqa-5666e5a8-7375-45b7-9d59-5ea7348431ef-pharmaceutics",
@@ -70546,7 +70546,7 @@ window.OpenPharmacyQuestions = [
     "id": "medmcqa-402b0151-25ba-4a21-b37d-aa0a617eefc4",
     "objective": "pharmaceutics · MedMCQA",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "topic": "Stage 2 · Therapeutics · Ocular, reproductive and endocrine disorders",
     "prompt": "How many mm from the limbus is the safest site of intravitreal injection?",
     "options": [
       [
@@ -70570,7 +70570,7 @@ window.OpenPharmacyQuestions = [
     "explanation": "Source answer key: C. 3-4 mm. (Refer: AK Khurana Comprehensive Ophthalmology, 6th edition, pg no. 171)Intravitreal injection (distance from Limbus)For aphakics-3mmFor pseudophakes-3.5mmFor phakics-4mm",
     "rationales": {},
     "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "examTopic": "stage-2",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70578,14 +70578,14 @@ window.OpenPharmacyQuestions = [
       "IN"
     ],
     "license": "Apache-2.0",
-    "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "stage": "stage-2",
+    "subject": "s2p1-therapeutics",
+    "subjectTitle": "Therapeutics",
+    "paperTitle": "Paper I: Pharmacy Practice",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s2p1-therapeutics-eye-repro-endocrine"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Ocular, reproductive and endocrine disorders"
   },
   {
     "id": "medmcqa-fafbad81-7ace-48ca-8cd1-8f7c56ecd112",
@@ -70636,7 +70636,7 @@ window.OpenPharmacyQuestions = [
     "id": "medmcqa-08831171-0348-4306-9e41-3095409611e6",
     "objective": "pharmaceutics · MedMCQA",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "topic": "Stage 2 · Therapeutics · Ocular, reproductive and endocrine disorders",
     "prompt": "In severe cases of anterior uveitis whole circle of pupil gets adhered to lens capsule resulting in:",
     "options": [
       [
@@ -70660,7 +70660,7 @@ window.OpenPharmacyQuestions = [
     "explanation": "Seclusio pupillae/ring synaechiae/annular synaechiae is seen in severe iritis or recurrent uveitis, in which whole circle of pupillary margin becomes tied down to the lens capsule. It can lead to secondary angle closure glaucoma. Note: Occlusio pupillae/blocked pupil occurs when exudation in uveitis is extensive. They organize across the entire pupillary area and opaque fibrous tissue fills the pupillary area. Festooned pupil: Pupil dilatation with atropine leads to failure of dilation of adhered segments resulting in irregularly shaped pupil. Pupil will be miotic and sluggishly reacting in uveitis. Ref: Parson's diseases of the eye, 21st edition, page no: 230",
     "rationales": {},
     "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "examTopic": "stage-2",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70668,20 +70668,20 @@ window.OpenPharmacyQuestions = [
       "IN"
     ],
     "license": "Apache-2.0",
-    "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "stage": "stage-2",
+    "subject": "s2p1-therapeutics",
+    "subjectTitle": "Therapeutics",
+    "paperTitle": "Paper I: Pharmacy Practice",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s2p1-therapeutics-eye-repro-endocrine"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Ocular, reproductive and endocrine disorders"
   },
   {
     "id": "medmcqa-49204ba5-9999-4f6c-83fc-c4648f20624c",
     "objective": "pharmaceutics · MedMCQA",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "topic": "Stage 2 · Therapeutics · Ocular, reproductive and endocrine disorders",
     "prompt": "Which drug is used in intracavernous injection for erectile dysfunction?",
     "options": [
       [
@@ -70705,7 +70705,7 @@ window.OpenPharmacyQuestions = [
     "explanation": "AlprostadilQ contains naturally occurring prostaglandin E and, hence has vasodilator action. It can be injected into corpora cavernosa or administered intraurethrally. The firm erection is produced within 2 to 3 minutes and may last for 1 hour. Other injectable medications for erectile dysfunction include: Papaverine Phentolamine",
     "rationales": {},
     "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "examTopic": "stage-2",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70713,20 +70713,20 @@ window.OpenPharmacyQuestions = [
       "IN"
     ],
     "license": "Apache-2.0",
-    "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "stage": "stage-2",
+    "subject": "s2p1-therapeutics",
+    "subjectTitle": "Therapeutics",
+    "paperTitle": "Paper I: Pharmacy Practice",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s2p1-therapeutics-eye-repro-endocrine"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Ocular, reproductive and endocrine disorders"
   },
   {
     "id": "medmcqa-c08898f8-1435-4b47-8e11-5485cfc8fe3f",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Clinical Pharmacy · Skin, cardiovascular and gastrointestinal disorders",
     "prompt": "Which type of haemorrhoids is treated by the injection of sclerosing agent?",
     "options": [
       [
@@ -70749,8 +70749,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "Source answer key: B. Internal haemorrhoids. Injection sclerotherapy is the treatment of choice of internal hemorrhoids. It helps in reducing the size of the hemorrhoids and stop it from bleeding. A solution containing either quinine and urea or phenol is used as the sclerosing agent. Hemorrhoids are swollen veins around the anus and in the rectum that may protrude from the anus. Patients presents with itching, burning, pain, swelling, irritation and bleeding per rectum. Bleeding is bright red in colour and is associated with bowel movements. Ref:Bailey and Love's Sho Practise of Surgery, 24th Edition, Page 1255.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "clinical pharmacy",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70759,20 +70759,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-clinical",
+    "subjectTitle": "Clinical Pharmacy",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms",
-      "s1p2-pharmaceutics-solutions"
+      "s1p2-clinical-skin-gi"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Skin, cardiovascular and gastrointestinal disorders"
   },
   {
     "id": "medmcqa-16880d89-b7b5-4219-b75d-cb5470b9947e-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Endocrine system and nutritional supplements",
     "prompt": "With DMPA, the next injection may be taken latest by:",
     "options": [
       [
@@ -70795,8 +70794,8 @@ window.OpenPharmacyQuestions = [
     "answer": "D",
     "explanation": "DMPA is effective for 13 weeks. It has grace period of 4 weeks, which means that this woman can get her next injection before completed 17 weeks. If she comes later than 17 weeks, then she will be given injection but will have to use backup for next 7 days, as injections would take time to become effective.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70805,19 +70804,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-endocrine"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Endocrine system and nutritional supplements"
   },
   {
     "id": "medmcqa-a1a829fb-fc50-4c7a-9a6d-7b7f4e37a812-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Clinical Pharmacy · First aid and emergency care",
     "prompt": "Following accidental intra-aerial injection of thiopentone, which should not be done?",
     "options": [
       [
@@ -70840,8 +70839,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Source answer key: A. Remove the needle. Thiopental slows the activity of your brain and nervous system. Thiopental is used to help you relax before you receive general anesthesia with an inhaled medication.Thiopental may be used for other purposes not listed in this medication guide.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "clinical pharmacy",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70850,13 +70849,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-clinical",
+    "subjectTitle": "Clinical Pharmacy",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-clinical-emergency"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "First aid and emergency care"
   },
   {
     "id": "medmcqa-c8c24b36-0891-45b2-a37d-a227252c6245-pharmaceutics",
@@ -70905,7 +70904,7 @@ window.OpenPharmacyQuestions = [
     "id": "medmcqa-50929cbe-d4e1-45c6-9752-eb9ae2fe6753-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "topic": "Stage 2 · Community Pharmacy Practice · Patient care, vaccination and devices",
     "prompt": "Yellow fever vaccination starts protection after how many days of injection -",
     "options": [
       [
@@ -70929,7 +70928,7 @@ window.OpenPharmacyQuestions = [
     "explanation": "Source answer key: B. 10 days. Source answer key: 5 days.",
     "rationales": {},
     "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "examTopic": "stage-2",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70937,20 +70936,20 @@ window.OpenPharmacyQuestions = [
       "IN"
     ],
     "license": "Apache-2.0",
-    "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "stage": "stage-2",
+    "subject": "s2p1-community",
+    "subjectTitle": "Community Pharmacy Practice",
+    "paperTitle": "Paper I: Pharmacy Practice",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s2p1-community-care"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Patient care, vaccination and devices"
   },
   {
     "id": "medmcqa-ff2354a9-2811-43a4-97d9-3c4091612557",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · General Pathology, Haematology, Clinical Chemistry · Wound healing, neoplasms and disease",
     "prompt": "A tumor has the following characteristics. Retrobulbar location within the muscle cone, well defined capsule, presents with slowly progressive proptosis, easily resectable, occurs most commonly in the 2nd to 4th decade. Most likely diagnosis is -",
     "options": [
       [
@@ -70973,8 +70972,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "Cavernous hemangioma is the most common benign, intraconal tumor in adults. Hemangiopericytoma is also retrobulbar intraconal lesion found in adults but is a rare tumor Moreover owing to its tendency to invade the adjacent tissues, its margins are less distinct than cavernous hemangioma. Rest 2 options i.e. Dermoid and Capillary hemangiomas are primarily extraconal lesions.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pathology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -70983,19 +70982,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-pathology",
+    "subjectTitle": "General Pathology, Haematology, Clinical Chemistry",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-path-neoplasia"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Wound healing, neoplasms and disease"
   },
   {
     "id": "medmcqa-779fc337-11a9-4af8-8019-0c80276765cf",
     "objective": "pharmaceutics · MedMCQA",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "topic": "Stage 2 · Therapeutics · Ocular, reproductive and endocrine disorders",
     "prompt": "Laser used in cutting out cataract capsule is",
     "options": [
       [
@@ -71019,7 +71018,7 @@ window.OpenPharmacyQuestions = [
     "explanation": "Source answer key: A. Nd : YAG laser. Source answer key: Diode.",
     "rationales": {},
     "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "examTopic": "stage-2",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71027,20 +71026,20 @@ window.OpenPharmacyQuestions = [
       "IN"
     ],
     "license": "Apache-2.0",
-    "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "stage": "stage-2",
+    "subject": "s2p1-therapeutics",
+    "subjectTitle": "Therapeutics",
+    "paperTitle": "Paper I: Pharmacy Practice",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s2p1-therapeutics-eye-repro-endocrine"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Ocular, reproductive and endocrine disorders"
   },
   {
     "id": "medmcqa-8720ef92-f9db-4bd8-8d6e-65670fad251c",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Toxicology and anaesthetics",
     "prompt": "Which of the following anaesthetic agent does not cause hypotension on injection ?",
     "options": [
       [
@@ -71063,8 +71062,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Ketamine causes increase in BP.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71073,13 +71072,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-toxicology"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Toxicology and anaesthetics"
   },
   {
     "id": "medmcqa-22492e18-1b16-4b47-9535-29e29360ac8a",
@@ -71129,8 +71128,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-d0e239f1-8cfa-4d0b-8334-6acb7a671c36-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Physiology · Specialized tissues and CNS functions",
     "prompt": "Genu of internal capsule carries -",
     "options": [
       [
@@ -71153,8 +71152,8 @@ window.OpenPharmacyQuestions = [
     "answer": "D",
     "explanation": "Source answer key: D. Corticonuclear tract. Desending (efferent) fibers passing through genu of internal cpsule are corticonuclear fibers.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "physiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71163,19 +71162,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-physiology",
+    "subjectTitle": "Medical Physiology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-physiology-special-tissues"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Specialized tissues and CNS functions"
   },
   {
     "id": "medmcqa-c1141cca-a33f-4001-830f-d3c0a7bea1eb-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Chemotherapeutic agents",
     "prompt": "Tetracycline injection causes palsy of which nerve?",
     "options": [
       [
@@ -71198,8 +71197,8 @@ window.OpenPharmacyQuestions = [
     "answer": "C",
     "explanation": "Source answer key: C. Radial. Source answer key: Median.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71208,19 +71207,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-chemo"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Chemotherapeutic agents"
   },
   {
     "id": "medmcqa-7bdc8144-4b5f-4ec7-b4ad-68f73e9cf05a",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Drug use in special populations",
     "prompt": "In a lady of 32 weeks pregnancy injection dexa- methasone is to given to prevent:",
     "options": [
       [
@@ -71243,8 +71242,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Source answer key: A. Respiratory distress syndrome. Administration of dexamethasone before delivery: – Reduces the incidence and severity of intraventricular hemorrhage – Accelerates fetal lung maturation in preterm labour and prevents hyaline membrane disease. It should be given atleast 24 hours before delivery. Its effect lasts for 7 days therefore earlier it was said that repeat injections of betamethasone should be given weekly. Recent trials have shown that repeated injection lead to an increase in incidence of cerebral palsy therefore repeated injections are not given. Steroid of choice for lung maturity is Betamethasone. Dose = 2 doses of 12 mg of steroid (i.e., 3 ampules) are given i/m - 24 hours apart. Adverse effects of Dexamethason…",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71253,19 +71252,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-special-populations"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Drug use in special populations"
   },
   {
     "id": "medmcqa-b04d29ea-23e7-4046-8162-e8d110dffdc0-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Chemotherapeutic agents",
     "prompt": "A 55 year old patient with disseminated tuberculosis is prescribed drugs. Which of the following might be seen in patient of TB, who has regularly been injecting intramuscular injection of streptomycin:",
     "options": [
       [
@@ -71288,8 +71287,8 @@ window.OpenPharmacyQuestions = [
     "answer": "D",
     "explanation": "Source answer key: D. Deafness. Source answer key: Impotence.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71298,13 +71297,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-chemo"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Chemotherapeutic agents"
   },
   {
     "id": "medmcqa-afb6c730-0158-4e01-b450-e1b4238e9998-pharmaceutics",
@@ -71352,8 +71351,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-fb71ea73-e6f9-4ebd-985b-b29a6a1a3d2b",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Clinical Pharmacy · Child, geriatric, surgical and critical care",
     "prompt": "Best parameter to monitor the response to injection of a bolus dose of fluids in a dehydrated child is",
     "options": [
       [
@@ -71376,8 +71375,8 @@ window.OpenPharmacyQuestions = [
     "answer": "D",
     "explanation": "Source answer key: D. Radial pulse. Signs of mild or moderate dehydration include: Thirst ,Dry or sticky mouth. Signs of severe dehydration include: Not peeing or having very dark yellow pee. Very dry skin. Feeling dizzy. Rapid heabeat. Rapid breathing. Sunken eyes. Sleepiness, lack of energy, confusion or irritability. Fainting. Reference: GHAI Essential pediatrics, 8th edition",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "clinical pharmacy",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71386,13 +71385,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-clinical",
+    "subjectTitle": "Clinical Pharmacy",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-clinical-child-care"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Child, geriatric, surgical and critical care"
   },
   {
     "id": "medmcqa-b90dd46f-ccce-4064-882e-498ee8a0ed33",
@@ -71485,8 +71484,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-cb529d1e-e0bc-424a-ac2c-5ba79adf6ae4-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Physiology · Integumentary, immune, endocrine and reproductive physiology",
     "prompt": "Which set of hormonal changes is most likely to occur in the plasma in response to the large dose of insulin injection?",
     "options": [
       [
@@ -71509,8 +71508,8 @@ window.OpenPharmacyQuestions = [
     "answer": "C",
     "explanation": "Source answer key: C. Growth Hormone ↑, Glucagon ↑, Epinephrine ↑. Large dose of insulin injection will cause hypoglycaemia. Hypoglycemia triggers increased secretion of at least four counterregulatory hormones: glucagon, epinephrine, growth hormone, and coisol. Insulin inhibits glucagon secretion, so low blood glucose has an indirect effect on glucagon secretion through removal of inhibition by insulin. Circulating catecholamines stimulate secretion of glucagon b2-adrenergic receptors Even mild hypoglycaemia is sensed by the CNS, which triggers a central sympathetic response. Glucagon and epinephrine increase the hepatic output of glucose by increasing glycogenolysis. The keys to counter-regulation appear to be glucagon>epinephrine Plasma glucose levels at…",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "physiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71519,19 +71518,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-physiology",
+    "subjectTitle": "Medical Physiology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-physiology-integumentary"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Integumentary, immune, endocrine and reproductive physiology"
   },
   {
     "id": "medmcqa-2724b61d-4c57-4f0f-bdc0-8a912143f0b1",
     "objective": "pharmaceutics · MedMCQA",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "topic": "Stage 2 · Community Pharmacy Practice · Patient care, vaccination and devices",
     "prompt": "Elemental iron and folic acid content of paediatric iron folic acid tablet supplied under INCH programme are –",
     "options": [
       [
@@ -71555,7 +71554,7 @@ window.OpenPharmacyQuestions = [
     "explanation": "Source answer key: A. 20 mg iron & 100 micro gram folic acid. National nutritional anemia prophylaxis programme is based on daily administration of Iron & folic acid tablets to maintain rural child health. For anemia prophylaxis FOLIEFER tablets with 20 mg elemental iron and 100 microgram folic acid are given to children for 3 months. For treatment upto 6 mg/kg elemental iron should be given for 3 months.",
     "rationales": {},
     "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "examTopic": "stage-2",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71563,14 +71562,14 @@ window.OpenPharmacyQuestions = [
       "IN"
     ],
     "license": "Apache-2.0",
-    "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "stage": "stage-2",
+    "subject": "s2p1-community",
+    "subjectTitle": "Community Pharmacy Practice",
+    "paperTitle": "Paper I: Pharmacy Practice",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s2p1-community-care"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Patient care, vaccination and devices"
   },
   {
     "id": "medmcqa-bc3daeab-d3a7-4da7-b4d2-8549093e342e-pharmaceutics",
@@ -71704,8 +71703,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-1ea84daf-d8a5-4550-89d7-6499fba9f09a-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · General Pathology, Haematology, Clinical Chemistry · Immunology of infective agents",
     "prompt": "Onion peel appearance of splenic capsule is seen in:",
     "options": [
       [
@@ -71728,8 +71727,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Source answer key: A. SLE. Source answer key: Sjogrens.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pathology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71738,19 +71737,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-pathology",
+    "subjectTitle": "General Pathology, Haematology, Clinical Chemistry",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-path-immune-infective"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Immunology of infective agents"
   },
   {
     "id": "medmcqa-24876de2-e604-4932-9965-65f811d42f2d",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Drug use in special populations",
     "prompt": "A 25 year old G2P, at 39 weeks gestation is electing to have spinal anaesthesia for a repeat cesarean section. 5 minutes after bupivacaine spinal injection, the patient becomes hypotensive and is complaining of tingling in her fingers with subjective difficulty breathing. Her oxygen saturation remains 100% and blood pressure in 90/60 mmHg The most likely etiology is.",
     "options": [
       [
@@ -71773,8 +71772,8 @@ window.OpenPharmacyQuestions = [
     "answer": "C",
     "explanation": "Source answer key: C. Decrease in volume of CSF in subarachnoid space facilitated higher spread of local anaesthetics. In pregnancy, CSF volume is decreased, thereby decreasing dose requirement of local anaesthetic. This facilitates spread of local anaesthetic when spinal anaesthesia is given.  would have been correct, if question mentioned Epidural anaesthesia.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71783,13 +71782,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-special-populations"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Drug use in special populations"
   },
   {
     "id": "medmcqa-bdc79862-7957-4e9a-881a-72693389e30d-pharmaceutics",
@@ -71838,7 +71837,7 @@ window.OpenPharmacyQuestions = [
     "id": "medmcqa-ceddf762-e410-4835-85f8-5319a40af431",
     "objective": "pharmaceutics · MedMCQA",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "topic": "Stage 2 · Therapeutics · Ocular, reproductive and endocrine disorders",
     "prompt": "A 24 year old underweight woman presents to you with progressive abdominal discomfo, dyspnoea, nausea and vomiting. Abdominal examination revealed cystic enlargement of ovaries. Relevant investigations results are as follows: Hematocrit - 57% Total count - 25000 /mm3 RFT -Impaired LFT - Mildly impaired USG - Massive ascites Serum peak oestradiol- 9000 pg/ ml X ray chest - shows pulmonary oedema History revealed that she had polycystic ovarian disease (PCOD) and was on treatment for infeility. She had received an injection last week from her infeility specialist. What is your diagnosis?",
     "options": [
       [
@@ -71862,7 +71861,7 @@ window.OpenPharmacyQuestions = [
     "explanation": "Here note that the serum peak oestradiol is very high and she had received an injection as a pa of her treatment for infeility which may have been human chorionic gonadotropin. This resulted in ovarian hyperstimulation syndrome. In Budd Chiari syndrome or Meigs syndrome oestradiol need not be this high. Note that thromboembolic complication may ensue ovarian hyperstimulation syndrome. Risk factors for ovarian hyperstimulation syndrome Age>35 years Asthenic habitus Pregnancy PCOS Serum oestradiol > 4000 pg/ml Luteal phase hcg stimulation >35 follicles Ref: Oxfords Handbook of clinical specialities, 8th Edition, Page 311",
     "rationales": {},
     "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "examTopic": "stage-2",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -71870,14 +71869,14 @@ window.OpenPharmacyQuestions = [
       "IN"
     ],
     "license": "Apache-2.0",
-    "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "stage": "stage-2",
+    "subject": "s2p1-therapeutics",
+    "subjectTitle": "Therapeutics",
+    "paperTitle": "Paper I: Pharmacy Practice",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s2p1-therapeutics-eye-repro-endocrine"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Ocular, reproductive and endocrine disorders"
   },
   {
     "id": "medmcqa-f47a4c54-0a69-4b46-99b6-a0947dbb8aad-pharmaceutics",
@@ -71968,8 +71967,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-27e25086-48b7-4e91-abe7-a9c88f9d1a61",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Gastrointestinal and musculoskeletal systems",
     "prompt": "Bradycardia is common after injection of –",
     "options": [
       [
@@ -71992,8 +71991,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "Source answer key: B. Succinyl choline. Succinylcholine is the only muscle relaxant, which stimulates vagus → Bradycardia.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72002,19 +72001,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-systems-gi-msk"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Gastrointestinal and musculoskeletal systems"
   },
   {
     "id": "medmcqa-9dbba7d3-334e-44ff-843b-b62c6a0021c6-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Nervous and cardiovascular systems",
     "prompt": "which of the following antipsychotic drugs is available as a depot injection?",
     "options": [
       [
@@ -72037,8 +72036,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Fluphenazine is an anti depressant that is also available as a depot preparation. REF KD TRIPATHI 8TH ED.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72047,19 +72046,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-systems-cns-cvs"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Nervous and cardiovascular systems"
   },
   {
     "id": "medmcqa-1775d277-8146-40ff-a234-6948edaa380f-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Microbiology, Parasitology and Immunology · Mycology and antifungal drugs",
     "prompt": "Capsule of Cryptococcus in CSF is best seen by-",
     "options": [
       [
@@ -72082,8 +72081,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "Source answer key: B. India ink preparation. Negative staining with India ink or Nigrosine are used to stain the capsule of Cryptococcus neoformans in CSF or blood.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "microbiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72092,19 +72091,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-microbiology",
+    "subjectTitle": "Medical Microbiology, Parasitology and Immunology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-mycology"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Mycology and antifungal drugs"
   },
   {
     "id": "medmcqa-d82f0a67-8017-43f8-b28c-6ec584ff3de3-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Microbiology, Parasitology and Immunology · Transplantation, hypersensitivity and disorders",
     "prompt": "A patient presents with fever, uicaria, itching and swelling followed by injection of Penicillin. It is due to",
     "options": [
       [
@@ -72127,8 +72126,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Source answer key: A. IgG Hypersensitivity. There are two clinical pictures that can result from penicillin allergy, namely acute (Type I) and sub-acute reactions (Type II) mediated by IgE and IgG antibodies respectively. The acute allergic reaction arises immediately or rapidly within minutes to an hour or two and includes sudden anaphylaxis with hypotension, bronchospasm, angioedema and uicaria. Acute reactions result from reaction with preformed IgE to penicillin as a result of previous exposure. A less dramatic picture may occur 7 to 10 days after penicillin treatment stas or 1-2 days after repeat therapy. In this setting, the picture is sub-acute and can include uicaria, fever and ahralgias or ahritis. The sub-acute reaction is c…",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "microbiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72137,19 +72136,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-microbiology",
+    "subjectTitle": "Medical Microbiology, Parasitology and Immunology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-immune-disorders"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Transplantation, hypersensitivity and disorders"
   },
   {
     "id": "medmcqa-5f2fa444-0595-47d9-90bc-76d95beefcaf",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Human Anatomy · Microscopic and gross anatomy",
     "prompt": "Fibrous capsule of TMJ has:",
     "options": [
       [
@@ -72172,8 +72171,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "Source answer key: B. Type 2 collagen.. Source answer key: Type 1 collagen..",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "anatomy",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72182,13 +72181,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-anatomy",
+    "subjectTitle": "Human Anatomy",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-anatomy-gross-micro"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Microscopic and gross anatomy"
   },
   {
     "id": "medmcqa-0cbb1665-7fbd-44b1-bc25-5e8a95d0cfd6-pharmaceutics",
@@ -72236,8 +72235,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-05bf0b21-7e42-4e3b-8740-57d4ef7b483e-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Microbiology, Parasitology and Immunology · Pyogenic cocci and enteric bacteria",
     "prompt": "Staphylococcal capsule is made up of:",
     "options": [
       [
@@ -72260,8 +72259,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "Ref: Ananthanarayan, Paniker CJ. Textbook of Microbiology. 6th Ed, London: John Wiley & Sons: 2000. & Prescott LM. Microbiology. 5th Ed. London: McGraw-Hill: 2002.Explanation:Capsules usually are composed of polysaccharides, but they may be constructed ot other materials.But, Bacillus anthracis has a capsule of poly-D- glutamic acid (polypeptide).Capsules and Slime LayersSome bacteria have a layer of material lying outside the cell wall.When the layer is well organized and not easily washed off. it is called a capsule.A slime layer is a zone of diffuse, unorganized material that is removed easily.Capsules and slime layers usually are composed of polysaccharides, but they may be constructed o…",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "microbiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72270,19 +72269,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-microbiology",
+    "subjectTitle": "Medical Microbiology, Parasitology and Immunology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-micro-pyogenic"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Pyogenic cocci and enteric bacteria"
   },
   {
     "id": "medmcqa-39438c8f-bbcb-4c99-819a-e0a0ba5cb695",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Clinical Pharmacy · Skin, cardiovascular and gastrointestinal disorders",
     "prompt": "The following is ideal for the treatment with injection of sclerosing agents",
     "options": [
       [
@@ -72305,8 +72304,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "It is ideal for first-degree internal hemorrhoids which bleed and for early second-degree internal hemorrhoids, injecting sclerosant will produce fibrosis in the submucosal region (sclerosis leading to mucosal fixation on to deeper planes and occlusion of lakes) thereby fixes the cushion which does not prolapse, causes strengthening of the vessel wall and obliteration of the vessel lumen it is done on op basis and gives 95% cure rate in the first-degree prolapse , it&;s a painless procedure and results are quick for prolapsed piles stapled haemorrhoidectomy is preferred, for external piles excision is done, for strangulated haemorrhoidectomy conservative management by sitz bath after 5days h…",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "clinical pharmacy",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72315,13 +72314,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-clinical",
+    "subjectTitle": "Clinical Pharmacy",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-clinical-skin-gi"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Skin, cardiovascular and gastrointestinal disorders"
   },
   {
     "id": "medmcqa-017bba7f-6fe9-48ca-b6ed-28e52d263b21",
@@ -72416,8 +72415,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-d5780db3-ceaf-45fc-a66b-f4eb1c21e3d7-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Human Anatomy · Microscopic and gross anatomy",
     "prompt": "A 67 year old patient has been given a course of antibiotics through gluteal intramuscular injections after a major abdominal surgery. To avoid damage to the sciatic nerve, during injection needle is to be inseed in which of the following area ?",
     "options": [
       [
@@ -72440,8 +72439,8 @@ window.OpenPharmacyQuestions = [
     "answer": "D",
     "explanation": "Inseion of needle at upper lateral quadrant of gluteal region doesn't injure nerves Needle inseion at lower medial quadrant damages sciatic and pudendal nerves Needle inseion at sacrospinous ligament damages pudendal nerves and vessels Needle inseion at the midway between ischial tuberosity and lesser trochanter damages sciatic nerve, posterior femoral cutaneous nerves. Ref: Gray's Anatomy The Anatomical Basics of Clinical Practice 41 e pg 1373.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "anatomy",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72450,19 +72449,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-anatomy",
+    "subjectTitle": "Human Anatomy",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-anatomy-gross-micro"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Microscopic and gross anatomy"
   },
   {
     "id": "medmcqa-2bf88b25-543e-49a3-aeab-b527d9ebf925-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Dermatological, ocular and otic pharmacology",
     "prompt": "A sunscreen ointment has a Sun-Protection-Factor (SPF) of 15.How much of UV radiation it filters out.",
     "options": [
       [
@@ -72485,8 +72484,8 @@ window.OpenPharmacyQuestions = [
     "answer": "C",
     "explanation": "\"SPF 15\" means that 1/15th of the burning radiation reaches the skin through the recommended thickness of sunscreen SPF 15 sunscreens filter out about 93% of UVB rays, while SPF 30 sunscreens filter out about 97%, SPF 50 sunscreens about 98% Ref: https://en.m.wikipedia.org/wiki/Sunscreen",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72495,19 +72494,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-topical"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Dermatological, ocular and otic pharmacology"
   },
   {
     "id": "medmcqa-31f2791c-844a-40ec-98ec-20f55b56c913-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Microbiology, Parasitology and Immunology · Toxigenic and anaerobic bacteria",
     "prompt": "Several children in the summer Camper hospitalized which symptoms thought to be due to injection of food containing botulinum toxin. The effect of botulinum toxin are likely to include",
     "options": [
       [
@@ -72530,8 +72529,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "Ref-KDT 6/e p93 Botulinum toxin inteeres with the release of ACh and thus acts as a parasympatholytic agent. Bronchospasm and diarrhoea are the symptoms of muscarinic stimulation whereas muscle spasms may be seen on nicotinic. stimulation. Cholinergic drugs cause cyclospasm whereas anticholinergics result in cycloplegia.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "microbiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72540,19 +72539,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-microbiology",
+    "subjectTitle": "Medical Microbiology, Parasitology and Immunology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-micro-anaerobes"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Toxigenic and anaerobic bacteria"
   },
   {
     "id": "medmcqa-1d7e4ce1-32e2-440d-9547-c128903c00ec",
     "objective": "pharmaceutics · MedMCQA",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "topic": "Stage 2 · Therapeutics · Ocular, reproductive and endocrine disorders",
     "prompt": "Posterior capsule opacities are treated by",
     "options": [
       [
@@ -72576,7 +72575,7 @@ window.OpenPharmacyQuestions = [
     "explanation": "Ans. is c i.e., Nd:YAG Laser * Nd:YAG Laser is used for treatment of posterior capsular opacities commonly seen after cataract surgeries.",
     "rationales": {},
     "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "examTopic": "stage-2",
     "source": "MedMCQA",
     "answerBasis": "editorial-corrected",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72584,20 +72583,20 @@ window.OpenPharmacyQuestions = [
       "IN"
     ],
     "license": "Apache-2.0",
-    "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "stage": "stage-2",
+    "subject": "s2p1-therapeutics",
+    "subjectTitle": "Therapeutics",
+    "paperTitle": "Paper I: Pharmacy Practice",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s2p1-therapeutics-eye-repro-endocrine"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Ocular, reproductive and endocrine disorders"
   },
   {
     "id": "medmcqa-004ecafe-46e2-4cad-bc67-7c92d90875b9",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmaceutics · Dispensing, weights and measures",
     "prompt": "Which of the following is a main ingredient of denture cleaning powder or tablets?",
     "options": [
       [
@@ -72620,7 +72619,7 @@ window.OpenPharmacyQuestions = [
     "answer": "C",
     "explanation": "All the denture cleansing powders and tablets contain detergent, flavouring agent, alkaline compounds and sodium perborate. The main component is sodium perborate. It decomposes in water to form a peroxide solution which inturn breaks down to liberate oxygen. These oxygen bubbles are the ones that remove the debri on the denture surface. Phillip’s 12th edition page 494",
     "rationales": {},
-    "paper": "paper-2",
+    "paper": "paper-1",
     "examTopic": "pharmaceutics",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
@@ -72634,10 +72633,9 @@ window.OpenPharmacyQuestions = [
     "subjectTitle": "Pharmaceutics",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms",
-      "s1p2-pharmaceutics-particles"
+      "s1p2-pharmaceutics-dispensing"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Dispensing, weights and measures"
   },
   {
     "id": "medmcqa-96e5f649-af4d-4560-96de-ccc8cda394cd",
@@ -72687,8 +72685,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-fa7a2753-d61b-48c3-89bd-d23841a16378-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Biochemistry and Molecular Biology · Drug metabolism and neurochemistry",
     "prompt": "Which of the following drug is inactive when given as oral dosage form ?",
     "options": [
       [
@@ -72711,8 +72709,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "* Prodrugs are the drugs which are inactive and are activated in the body. * Enalapril is an ACE inhibitor and is a prodrug. * Impoant examples of prodrugs include: All ACE inhibitors (except captopril and lisinopril) Prefer Prednisone Proton pump inhibitors Proguanil Doing Dipivefrine M Mercaptopurine Methyldopa Minoxidil D Levo-Dopa In Irinotecan Clinical Cyclophosphamide Clopidogrel Carbimazole Subjects Sulfasalazine",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "biochemistry",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72721,19 +72719,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-biochem",
+    "subjectTitle": "Biochemistry and Molecular Biology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-biochem-drug-metabolism"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Drug metabolism and neurochemistry"
   },
   {
     "id": "medmcqa-dcd9d9fc-7246-4542-95fa-73b39ea0964f",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Human Anatomy · Microscopic and gross anatomy",
     "prompt": "In interphalangeal joint, capsule is absent in the -",
     "options": [
       [
@@ -72756,8 +72754,8 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "Source answer key: B. Dorsal side. Ans- B Gray's anatomy 3rd edition: The interphalangeal joints of the hand are hinge joints that allow mainly flexion and extension. They are reinforced by medial and lateral collateral ligaments and palmar ligaments.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "anatomy",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72766,19 +72764,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-anatomy",
+    "subjectTitle": "Human Anatomy",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-anatomy-gross-micro"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Microscopic and gross anatomy"
   },
   {
     "id": "medmcqa-8c8244f9-b55a-449a-add7-58b5467c175c",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Clinical Pharmacy · Child, geriatric, surgical and critical care",
     "prompt": "Safest site for IM injection in children:",
     "options": [
       [
@@ -72801,8 +72799,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Source answer key: A. Vastus lateralis. Source answer key: Ventrogluteal..",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "clinical pharmacy",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72811,19 +72809,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-clinical",
+    "subjectTitle": "Clinical Pharmacy",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-clinical-child-care"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Child, geriatric, surgical and critical care"
   },
   {
     "id": "medmcqa-31692dd0-581c-4551-8484-df13cbe73635-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Drug use in special populations",
     "prompt": "In pregnancy content of Iron in IFA tablet is",
     "options": [
       [
@@ -72846,8 +72844,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Source answer key: A. 100 mg. Source answer key: 800 mg.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72856,19 +72854,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-special-populations"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Drug use in special populations"
   },
   {
     "id": "medmcqa-823673ec-8927-412c-a134-1a1390e31c44-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "topic": "Stage 2 · Community Pharmacy Practice · Patient care, vaccination and devices",
     "prompt": "Yellow Fever vaccination stas protection after how many days of injection -",
     "options": [
       [
@@ -72892,7 +72890,7 @@ window.OpenPharmacyQuestions = [
     "explanation": "<p> yellow fever vaccine:- 17 D vaccine Live attenuated prepared from a non virulent strain (17D strain). Administered subcutaneously at the inseion of deltoid . Single dose 0.5 ml irrespective of age. Revaccination after 10 years. Storage: +5 to -30 deg celcius. Yellow fever vaccine production centre in India- central research institute, kasauli. Protection offered after 10 days of injection. {Reference: park&;s textbook of preventive and social medicine, 23rd edition, pg no.283}</p",
     "rationales": {},
     "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "examTopic": "stage-2",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72900,20 +72898,20 @@ window.OpenPharmacyQuestions = [
       "IN"
     ],
     "license": "Apache-2.0",
-    "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "stage": "stage-2",
+    "subject": "s2p1-community",
+    "subjectTitle": "Community Pharmacy Practice",
+    "paperTitle": "Paper I: Pharmacy Practice",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s2p1-community-care"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Patient care, vaccination and devices"
   },
   {
     "id": "medmcqa-07dfaeff-f50d-4232-9278-8ea1d718af93-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Physiology · Specialized tissues and CNS functions",
     "prompt": "The internal capsule is made up of which of the following fibres ?",
     "options": [
       [
@@ -72936,8 +72934,8 @@ window.OpenPharmacyQuestions = [
     "answer": "D",
     "explanation": "Projection Fibres- These are fibres which connect the cerebral coex to other pas of the CNS, e.g.1) the brainstem and spinal cord. Many important tracts, e.g.2) coicospinal and coicopontine are made up of projection fibres. Ref : B D Chaurasia's Human Anatomy , seventh edition , volume 4, pg . no., 145.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "physiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72946,19 +72944,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-physiology",
+    "subjectTitle": "Medical Physiology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-physiology-special-tissues"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Specialized tissues and CNS functions"
   },
   {
     "id": "medmcqa-d2c54f09-41a5-4531-9be7-57b47da10357",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Drug use in special populations",
     "prompt": "To prevent which of the following condition, dexamethasone injection is given to a lady of 32 weeks pregnancy?",
     "options": [
       [
@@ -72981,8 +72979,8 @@ window.OpenPharmacyQuestions = [
     "answer": "D",
     "explanation": "Antenatal maternal steroid injection at < 32weeks gestation is associated with a 60% reduction in the risk of respiratory distress syndrome. In such cases 12 mg betamethasone is given intramuscularly in 2 doses 24 hours apa. Steroids act on type II pneumocyte and stimulate surfactant synthesis. Ref: Textbook of gynecology by D C Dutta 4th Edition, Page 474-5 ; Obstetrics and Gynaecology By Sarabatnam Arulkumaran, Page 351.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -72991,19 +72989,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-special-populations"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Drug use in special populations"
   },
   {
     "id": "medmcqa-a7c9f55b-7a21-49c7-b02d-14f80bf0fdab",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Physiology · Integumentary, immune, endocrine and reproductive physiology",
     "prompt": "Intracytoplasmic injection of sperm is done when the infeile male has sperm count less than?",
     "options": [
       [
@@ -73026,8 +73024,8 @@ window.OpenPharmacyQuestions = [
     "answer": "C",
     "explanation": "Ans. is 'c' i.e., 5 million/mlIndications of ICSI in male infeility comprise:Sperm count less than 5 million/mL. Decreased or absent motility of sperms.Many abnormal sperms. Previous failed IVF.Unexplained infeility.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "physiology",
     "source": "MedMCQA",
     "answerBasis": "editorial-corrected",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -73036,19 +73034,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-physiology",
+    "subjectTitle": "Medical Physiology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-physiology-integumentary"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Integumentary, immune, endocrine and reproductive physiology"
   },
   {
     "id": "medmcqa-a785bece-f7fd-45aa-ab13-76d44843a16e",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Drug use in special populations",
     "prompt": "A 28-year-old female opts for painless labor. On administration of the epidural anesthetic, there is a sudden drop in the blood pressure. The reason for this was found to be accidental intravenous injection of the anesthetic drug. Which of the following drugs is the most likely responsible for the present condition?",
     "options": [
       [
@@ -73071,8 +73069,8 @@ window.OpenPharmacyQuestions = [
     "answer": "D",
     "explanation": ") BupivacaineBupivacaineBupivacaine is typically used in painless labor.It is long-acting and an amide local anesthetic.It is injected outside the duramater.The most important complication is accidental intravenous administration of the drug.This can be prevented by slow administration in 3-5 mL increments gradually to watch out for the side effects related to intravenous administration.Bupivacaine binds to the sodium channels more strongly, especially those in the bundle of His, when compared to local anesthetics.This can result in significant cardiac arrhythmias, which present as palpitations and hypotension.Concentrations of 0.125 % and 0.25 % are used in painless labor; 0.75 % is absolut…",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -73081,19 +73079,19 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-special-populations"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Drug use in special populations"
   },
   {
     "id": "medmcqa-31fd4c7d-c6bc-4a5c-9a08-c5d7d08af8c5-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Medical Physiology · Specialized tissues and CNS functions",
     "prompt": "Which of the following nerve fibers are present in the genu of internal capsule?",
     "options": [
       [
@@ -73116,8 +73114,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Source answer key: A. Sensory fibres from thalamus to brain. Fibres travelling from the ventral posterior nuclei of the thalamus to the somatosensory area (in the postcentral gyrus) constitute the superior thalamic radiation. These fibres occupy the genu and posterior limb of the capsule. These fibres are third order sensory neurons responsible for conveying somesthetic sensations to the cerebral coex. Ref: Textbook of Human Neuroanatomy By Inderbir Singh, 7th edition, Page 230-231.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "physiology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -73126,13 +73124,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
-    "paperTitle": "Paper II: Pharmaceutical Sciences",
+    "subject": "s1p1-physiology",
+    "subjectTitle": "Medical Physiology",
+    "paperTitle": "Paper I: Basic Medical, Chemical and Physical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p1-physiology-special-tissues"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Specialized tissues and CNS functions"
   },
   {
     "id": "medmcqa-1186ecd4-31ac-4f77-bd81-e70ca6fe28cb-pharmaceutics",
@@ -73182,8 +73180,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-d40e50da-2367-4936-930a-7d8c81f3bc48",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Nervous and cardiovascular systems",
     "prompt": "Which of the following antipsychotics is available in a depot injection?",
     "options": [
       [
@@ -73206,8 +73204,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Ans. a. Fluphenazine Fluphenazine decanoate can be given as a depot i.m. injection every 2-4 weeks. \"Long acting intramuscular (IM) depot preparations of antipsychotics include fluphenazine decanoate, fluphenazine enanthate, flupenthixol decanoate, haloperidol decanoate, olanzapine pamoate, pipotiazine palmitate, resperidone consta and zulcopenthixol decanoate.\" Long Acting Intramuscular (IM) Depot Preparations of Antipsychotics Fluphenazine decanoate Haloperidol decanoate Resperidone consta Fluphenazine enanthate Olanzapine pamoate Zulcopenthixol decanoate Flupenthixol decanoate Pipotiazine palmitate",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "editorial-corrected",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -73216,13 +73214,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-systems-cns-cvs"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Nervous and cardiovascular systems"
   },
   {
     "id": "medmcqa-6a923c80-beca-46fc-992b-32b2a1ef0a24",
@@ -73315,8 +73313,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-937d472f-81cd-4380-852f-26ca21e363ca-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Clinical Pharmacy · First aid and emergency care",
     "prompt": "Following accidental intra–arterial injection of thiopentone, which should not be done?",
     "options": [
       [
@@ -73339,8 +73337,8 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Source answer key: A. Remove the needle. Treatment of accidental intra-arterial injection of thiopentone is: Immediately stop the further injection. Leave the needle at the site. Inject heparin through this needle. Inject papaverine through this needle. If vasodilators like papaverine are not available, xylocaine can be used. Brachial plexus or stellate ganglion block should be done to relieve vasospasm.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "clinical pharmacy",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -73349,13 +73347,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-clinical",
+    "subjectTitle": "Clinical Pharmacy",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-clinical-emergency"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "First aid and emergency care"
   },
   {
     "id": "medmcqa-77044608-be3e-4f75-bd9b-7f170c003522-pharmaceutics",
@@ -73403,8 +73401,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-f145bbd1-0500-4e15-9c91-d7747e3384bd-pharmaceutics",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmacology · Nervous and cardiovascular systems",
     "prompt": "Clonidine is used as an antihypertensive agent but if used as a fast intravenous injection, it can increase the blood pressure due to:",
     "options": [
       [
@@ -73427,8 +73425,8 @@ window.OpenPharmacyQuestions = [
     "answer": "C",
     "explanation": "Source answer key: C. Agonistic action on vascular α2 adrenergic receptors. Source answer key: Release of noradrenaline from adrenergic nerve endings.",
     "rationales": {},
-    "paper": "paper-2",
-    "examTopic": "pharmaceutics",
+    "paper": "paper-1",
+    "examTopic": "pharmacology",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
     "sourceUrl": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
@@ -73437,13 +73435,13 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "Apache-2.0",
     "stage": "stage-1",
-    "subject": "s1p2-pharmaceutics",
-    "subjectTitle": "Pharmaceutics",
+    "subject": "s1p2-pharmacology",
+    "subjectTitle": "Pharmacology",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharm-systems-cns-cvs"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Nervous and cardiovascular systems"
   },
   {
     "id": "medmcqa-05fd397f-6c46-4056-9871-f30f2d4efca0",
@@ -73491,8 +73489,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "medmcqa-f46ce17d-9fdd-4d2b-8ec4-a2bf45dd562a",
     "objective": "pharmaceutics · MedMCQA",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmaceutics · Unit processes and equipment",
     "prompt": "Mercury vapourisation seen during processing while using with premeasured capsule during",
     "options": [
       [
@@ -73515,7 +73513,7 @@ window.OpenPharmacyQuestions = [
     "answer": "A",
     "explanation": "Source answer key: A. Condensation. Source answer key: Trituration.",
     "rationales": {},
-    "paper": "paper-2",
+    "paper": "paper-1",
     "examTopic": "pharmaceutics",
     "source": "MedMCQA",
     "answerBasis": "Source answer key and explanation",
@@ -73529,9 +73527,9 @@ window.OpenPharmacyQuestions = [
     "subjectTitle": "Pharmaceutics",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms"
+      "s1p2-pharmaceutics-unit-processes"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Unit processes and equipment"
   },
   {
     "id": "medmcqa-19db95d6-4e99-4e69-b1c6-b8ae54286171",
@@ -74554,7 +74552,7 @@ window.OpenPharmacyQuestions = [
     "id": "scribd-paper-2-093",
     "objective": "scribd-paper-2-093",
     "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutical Chemistry · Types and properties of solutions",
+    "topic": "Stage 1 · Pharmaceutics · Types and properties of solutions",
     "paper": "paper-2",
     "examTopic": "pharmaceutical chemistry",
     "prompt": "The ability within a given range for a test method to obtain results that is directly proportional to the concentration of analyte in the sample, best describes its",
@@ -74587,8 +74585,8 @@ window.OpenPharmacyQuestions = [
     ],
     "license": "See open-pharmacy-license.txt",
     "stage": "stage-1",
-    "subject": "s1p2-pharmchem",
-    "subjectTitle": "Pharmaceutical Chemistry",
+    "subject": "s1p2-pharmaceutics",
+    "subjectTitle": "Pharmaceutics",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
       "s1p2-pharmaceutics-solutions"
@@ -124354,8 +124352,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "ppb-mock-v6-p2-q28",
     "objective": "Pharmaceutics · volume 6 question 28",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmaceutics · Prescription processing and calculations",
     "prompt": "How many grams of potassium chloride (MW = 74.5 g/mol) are contained in 100 mL of a 15% w/v KCl injection ampoule?",
     "options": [
       [
@@ -124378,7 +124376,7 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "15% w/v means 15 g of solute per 100 mL of solution.",
     "rationales": {},
-    "paper": "paper-2",
+    "paper": "paper-1",
     "examTopic": "pharmaceutics",
     "source": "MedQuora PPB Board Mock Series Volume 6",
     "answerBasis": "Published rationale in the mock series",
@@ -124393,10 +124391,9 @@ window.OpenPharmacyQuestions = [
     "subjectTitle": "Pharmaceutics",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms",
-      "s1p2-pharmaceutics-solutions"
+      "s1p2-pharmaceutics-calculations"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Prescription processing and calculations"
   },
   {
     "id": "ppb-mock-v6-p2-q29",
@@ -135413,8 +135410,8 @@ window.OpenPharmacyQuestions = [
   {
     "id": "ppb-mock-v8-p2-q32",
     "objective": "Pharmaceutics · volume 8 question 32",
-    "course": "paper-2",
-    "topic": "Stage 1 · Pharmaceutics · Dosage forms and excipients",
+    "course": "paper-1",
+    "topic": "Stage 1 · Pharmaceutics · Prescription processing and calculations",
     "prompt": "A prescription calls for 0.25 mg of digoxin. How many 125 microgram (mcg) tablets must the patient take per dose?",
     "options": [
       [
@@ -135437,7 +135434,7 @@ window.OpenPharmacyQuestions = [
     "answer": "B",
     "explanation": "0.25 mg = 250 mcg; 250 mcg ÷ 125 mcg/tablet = 2 tablets.",
     "rationales": {},
-    "paper": "paper-2",
+    "paper": "paper-1",
     "examTopic": "pharmaceutics",
     "source": "MedQuora PPB Board Mock Series Volume 8",
     "answerBasis": "Published rationale in the mock series",
@@ -135452,10 +135449,9 @@ window.OpenPharmacyQuestions = [
     "subjectTitle": "Pharmaceutics",
     "paperTitle": "Paper II: Pharmaceutical Sciences",
     "focusPaths": [
-      "s1p2-pharmaceutics-dosage-forms",
       "s1p2-pharmaceutics-calculations"
     ],
-    "subtopic": "Dosage forms and excipients"
+    "subtopic": "Prescription processing and calculations"
   },
   {
     "id": "ppb-mock-v8-p2-q33",

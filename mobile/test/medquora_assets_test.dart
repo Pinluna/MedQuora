@@ -49,10 +49,10 @@ void main() {
     expect(prompts, hasLength(3870));
     final paperOne = questionData.where((item) => item['paper'] == 'paper-1');
     final paperTwo = questionData.where((item) => item['paper'] == 'paper-2');
-    expect(paperOne, hasLength(1824));
-    expect(paperTwo, hasLength(2046));
-    expect(questionData.where((item) => item['stage'] == 'stage-1'), hasLength(3575));
-    expect(questionData.where((item) => item['stage'] == 'stage-2'), hasLength(295));
+    expect(paperOne, hasLength(1873));
+    expect(paperTwo, hasLength(1997));
+    expect(questionData.where((item) => item['stage'] == 'stage-1'), hasLength(3565));
+    expect(questionData.where((item) => item['stage'] == 'stage-2'), hasLength(305));
     expect((syllabusData['stages'] as List<dynamic>), hasLength(2));
     expect((syllabusData['references'] as List<dynamic>), hasLength(30));
     for (final item in questionData.cast<Map<String, dynamic>>()) {
