@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#faf5ef">
+    <meta name="theme-color" content="#f3f7fa">
     <meta name="description" content="MedQuora helps health-science learners practice shared medical foundations, reflect, and review.">
     <title>MedQuora — Clinical Study Studio</title>
     <link rel="stylesheet" href="styles.css">
@@ -68,6 +68,15 @@
           <small id="region-note">Question bank items carry region tags; practice stays globally mixed.</small>
         </label>
 
+        <label class="context-setting display-setting">
+          <span>DISPLAY SIZE</span>
+          <select id="display-size" aria-describedby="display-note">
+            <option value="medium">Medium — same on every device</option>
+            <option value="system">Use my device settings</option>
+          </select>
+          <small id="display-note">Medium keeps a consistent study size. Device settings follow your system text size.</small>
+        </label>
+
         <div class="sidebar-spacer"></div>
         <div class="streak-card">
           <div class="streak-icon" aria-hidden="true">✦</div>
@@ -96,7 +105,7 @@
           </button>
           <div class="breadcrumbs"><span>WORKSPACE</span><i>/</i><strong>OVERVIEW</strong></div>
           <div class="topbar-tools">
-            <span class="version-badge">v1.7.2</span>
+            <span class="version-badge">v1.8.0</span>
             <label class="search-box">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.2 4.2"/></svg>
               <input id="course-search" type="search" placeholder="Find a course" aria-label="Find a course">
@@ -154,7 +163,7 @@
               </div>
               <span class="date-chip" id="syllabus-count">0 SESSIONS AVAILABLE</span>
             </div>
-            <p class="syllabus-intro">Work through each subject in the order shown in the registration guidelines. Open a subject to practise a named subheading; every session uses unseen questions and saves its review to history.</p>
+            <p class="syllabus-intro">Choose a stage, then choose Paper I or Paper II. Each paper opens its subjects and named subtopics, ready for practice with unseen questions.</p>
             <div class="stage-grid" id="stage-grid" aria-live="polite"></div>
             <details class="reference-list">
               <summary>Suggested reference materials from page 21</summary>
@@ -265,6 +274,19 @@
         <p class="review-summary" id="review-summary"></p>
         <div class="review-list" id="review-list"></div>
         <p class="disclaimer">Educational revision only—not clinical guidance. Progress is saved on this device.</p>
+      </div>
+    </dialog>
+
+    <dialog class="stage-dialog" id="stage-dialog" aria-labelledby="stage-dialog-title">
+      <form method="dialog" class="dialog-close-form">
+        <button class="icon-button dialog-close" aria-label="Close practice choices" value="close">×</button>
+      </form>
+      <div class="dialog-content">
+        <button class="stage-back" id="stage-back" type="button" hidden>← Back to papers</button>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> SYLLABUS PRACTICE</p>
+        <h2 id="stage-dialog-title">Choose a stage</h2>
+        <p class="stage-dialog-subtitle" id="stage-dialog-subtitle"></p>
+        <div class="stage-dialog-content" id="stage-dialog-content"></div>
       </div>
     </dialog>
 

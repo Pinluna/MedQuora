@@ -20,12 +20,12 @@ import android.widget.TextView
 
 class WidgetConfigActivity : Activity() {
     private val modes = listOf(
-        "Study plan + progress" to "both",
+        "Progress + reminder" to "both",
         "Progress only" to "progress",
-        "Study plan only" to "plan",
+        "Reminder only" to "plan",
     )
     private val accents = listOf(
-        "Teal" to "teal",
+        "Cyan" to "teal",
         "Blue" to "blue",
         "Purple" to "purple",
     )
@@ -104,7 +104,7 @@ class WidgetConfigActivity : Activity() {
                 text = label
                 tag = key
                 textSize = 14f
-                buttonTintList = ColorStateList.valueOf(Color.rgb(40, 124, 118))
+                buttonTintList = ColorStateList.valueOf(Color.rgb(15, 124, 147))
             }
             accentGroup.addView(radio)
             if (preferences.getString(MedQuoraWidgetProvider.accentKey(widgetId), "teal") == key) {

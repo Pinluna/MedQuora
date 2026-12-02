@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#faf5ef">
+    <meta name="theme-color" content="#f3f7fa">
     <meta name="description" content="MedQuora helps health-science learners practice shared medical foundations, reflect, and review.">
     <title>MedQuora — Clinical Study Studio</title>
     <link rel="stylesheet" href="styles.css">
@@ -68,6 +68,15 @@
           <small id="region-note">Question bank items carry region tags; practice stays globally mixed.</small>
         </label>
 
+        <label class="context-setting display-setting">
+          <span>DISPLAY SIZE</span>
+          <select id="display-size" aria-describedby="display-note">
+            <option value="medium">Medium — same on every device</option>
+            <option value="system">Use my device settings</option>
+          </select>
+          <small id="display-note">Medium keeps a consistent study size. Device settings follow your system text size.</small>
+        </label>
+
         <div class="sidebar-spacer"></div>
         <div class="streak-card">
           <div class="streak-icon" aria-hidden="true">✦</div>
@@ -96,7 +105,7 @@
           </button>
           <div class="breadcrumbs"><span>WORKSPACE</span><i>/</i><strong>OVERVIEW</strong></div>
           <div class="topbar-tools">
-            <span class="version-badge">v1.7.2</span>
+            <span class="version-badge">v1.8.0</span>
             <label class="search-box">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.2 4.2"/></svg>
               <input id="course-search" type="search" placeholder="Find a course" aria-label="Find a course">
@@ -154,7 +163,7 @@
               </div>
               <span class="date-chip" id="syllabus-count">0 SESSIONS AVAILABLE</span>
             </div>
-            <p class="syllabus-intro">Work through each subject in the order shown in the registration guidelines. Open a subject to practise a named subheading; every session uses unseen questions and saves its review to history.</p>
+            <p class="syllabus-intro">Choose a stage, then choose Paper I or Paper II. Each paper opens its subjects and named subtopics, ready for practice with unseen questions.</p>
             <div class="stage-grid" id="stage-grid" aria-live="polite"></div>
             <details class="reference-list">
               <summary>Suggested reference materials from page 21</summary>
@@ -211,7 +220,7 @@
                   <h2>Board exam simulations</h2>
                 </div>
               </div>
-              <p class="board-exam-intro">Each paper is a 60-question, 60-minute simulation. Paper 1 and Paper 2 banks are strictly separated by topic. Sessions use only unseen questions; reset a paper when fewer than 60 remain. These are practice simulations—not official papers or a past-year archive.</p>
+              <p class="board-exam-intro">Each paper is a 150-question, 150-minute simulation. Paper 1 and Paper 2 banks are strictly separated by topic, and Yes/No items are mixed in whenever the bank includes them. Sessions use only unseen questions; reset a paper when fewer than 150 remain. These are practice simulations—not official papers or a past-year archive.</p>
               <div class="exam-grid" id="exam-grid" aria-live="polite"></div>
               <p class="exam-disclaimer">The 3,870-question bank combines <a href="https://github.com/rocksonsamuel96/PharmacyQuizChallenge-">Pharmacy Quiz Challenge</a> (MIT), <a href="https://huggingface.co/datasets/openlifescienceai/medmcqa">MedMCQA</a> (Apache-2.0), <a href="https://github.com/Google-Health/rxqa">RxQA</a> (CC BY 4.0), <a href="https://durgical.com/en/practice/questions.json">DurgiPedia</a> (CC BY 4.0), <a href="https://huggingface.co/datasets/ekacare/Eka_NFI_MCQA">Eka NFI</a> (MIT), <a href="https://oer.galileo.usg.edu/chemistry-ancillary/18">OpenALG</a> (CC BY 4.0), OpenExamPrep, PharmaProLearn, MedQuora original questions, the local PPB Board Mock Series volumes, and the <a href="https://www.scribd.com/document/897815579/stagetwopapertwo">PPB Stage Two Paper II model paper</a>. Every item carries its source, license, and region tag; Scribd answers without a published key are labelled editorial best-evidence. <a href="assets/open-pharmacy-license.txt">Read the open-source licenses</a>. Content is not officially endorsed or clinically reviewed.</p>
             </section>
@@ -240,7 +249,7 @@
         <button class="icon-button dialog-close" aria-label="Close practice" value="close">×</button>
       </form>
       <div class="dialog-content">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> <span id="session-label">QUICK PRACTICE</span> <span class="question-count" id="question-count">01 / 01</span><span class="exam-timer" id="exam-timer" role="timer" aria-label="Time remaining" hidden>60:00</span></p>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> <span id="session-label">QUICK PRACTICE</span> <span class="question-count" id="question-count">01 / 01</span><span class="exam-timer" id="exam-timer" role="timer" aria-label="Time remaining" hidden>150:00</span></p>
         <h2 id="dialog-title">Check your understanding</h2>
         <p class="question-topic" id="question-topic"></p>
         <p class="question-prompt" id="question-prompt"></p>
@@ -265,6 +274,19 @@
         <p class="review-summary" id="review-summary"></p>
         <div class="review-list" id="review-list"></div>
         <p class="disclaimer">Educational revision only—not clinical guidance. Progress is saved on this device.</p>
+      </div>
+    </dialog>
+
+    <dialog class="stage-dialog" id="stage-dialog" aria-labelledby="stage-dialog-title">
+      <form method="dialog" class="dialog-close-form">
+        <button class="icon-button dialog-close" aria-label="Close practice choices" value="close">×</button>
+      </form>
+      <div class="dialog-content">
+        <button class="stage-back" id="stage-back" type="button" hidden>← Back to papers</button>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> SYLLABUS PRACTICE</p>
+        <h2 id="stage-dialog-title">Choose a stage</h2>
+        <p class="stage-dialog-subtitle" id="stage-dialog-subtitle"></p>
+        <div class="stage-dialog-content" id="stage-dialog-content"></div>
       </div>
     </dialog>
 

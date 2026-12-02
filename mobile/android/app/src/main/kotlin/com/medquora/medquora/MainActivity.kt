@@ -1,12 +1,15 @@
 package com.medquora.medquora
 
+import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.net.Uri
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 
 class MainActivity : FlutterActivity() {
     private var widgetChannel: MethodChannel? = null
+    private var browserChannel: MethodChannel? = null
     private var pendingQuickPractice = false
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
@@ -35,6 +38,7 @@ class MainActivity : FlutterActivity() {
                             .putInt("streak", stats.number("streak"))
                             .putInt("accuracy", stats.number("accuracy"))
                             .putInt("weeklyProgress", stats.number("weeklyProgress"))
+                            .putInt("weeklyGoal", stats.number("weeklyGoal", 20))
                             .putInt("total", stats.number("total"))
                             .apply()
                         MedQuoraWidgetProvider.updateAll(this)
@@ -53,6 +57,34 @@ class MainActivity : FlutterActivity() {
                 }
             }
         }
+
+        browserChannel = MethodChannel(
+            flutterEngine.dartExecutor.binaryMessenger,
+            BROWSER_CHANNEL_NAME,
+        ).also { channel ->
+            channel.setMethodCallHandler { call, result ->
+                when (call.method) {
+                    "openUrl" -> {
+                        val url = call.arguments as? String
+                        val uri = url?.let { Uri.parse(it) }
+                        if (uri == null || (uri.scheme != "http" && uri.scheme != "https")) {
+                            result.error("INVALID_URL", "Only web links can be opened.", null)
+                            return@setMethodCallHandler
+                        }
+                        try {
+                            startActivity(
+                                Intent(Intent.ACTION_VIEW, uri).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+                            )
+                            result.success(true)
+                        } catch (error: ActivityNotFoundException) {
+                            result.error("NO_BROWSER", "No browser is available on this device.", null)
+                        }
+                    }
+
+                    else -> result.notImplemented()
+                }
+            }
+        }
     }
 
     override fun onNewIntent(intent: Intent) {
@@ -64,12 +96,13 @@ class MainActivity : FlutterActivity() {
         }
     }
 
-    private fun Map<*, *>.number(key: String): Int {
-        return (this[key] as? Number)?.toInt()?.coerceAtLeast(0) ?: 0
+    private fun Map<*, *>.number(key: String, default: Int = 0): Int {
+        return (this[key] as? Number)?.toInt()?.coerceAtLeast(0) ?: default
     }
 
     companion object {
         const val CHANNEL_NAME = "com.medquora/widget"
+        const val BROWSER_CHANNEL_NAME = "com.medquora/browser"
         const val ACTION_OPEN_QUICK_PRACTICE = "com.medquora.OPEN_QUICK_PRACTICE"
     }
 }

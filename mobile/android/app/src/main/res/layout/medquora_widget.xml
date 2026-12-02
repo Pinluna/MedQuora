@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/widget_card"
     android:layout_width="match_parent"
@@ -21,12 +22,22 @@
 
         <TextView
             android:id="@+id/widget_title"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="9dp"
+            android:layout_weight="1"
             android:text="@string/app_name"
             android:textColor="#FFFFFF"
             android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/widget_goal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GOAL 20"
+            android:textColor="#82C3D5"
+            android:textSize="11sp"
             android:textStyle="bold" />
     </LinearLayout>
 
@@ -35,12 +46,41 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="10dp"
-        android:text="Ready for a focused study session"
-        android:textColor="#F6D9C4"
+        android:text="Take a 5-minute practice break"
+        android:textColor="#D6EAF3"
         android:textSize="14sp" />
 
     <LinearLayout
-        android:id="@+id/widget_stats"
+        android:id="@+id/widget_progress_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ProgressBar
+            android:id="@+id/widget_progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="0dp"
+            android:layout_height="8dp"
+            android:layout_weight="1"
+            android:max="20"
+            android:progress="0"
+            android:progressBackgroundTint="#173244"
+            android:progressTint="#12A1BD" />
+
+        <TextView
+            android:id="@+id/widget_week"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="0 / 20"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/widget_streak_row"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="10dp"
@@ -48,23 +88,30 @@
         android:orientation="horizontal">
 
         <TextView
-            android:id="@+id/widget_week"
-            android:layout_width="0dp"
+            android:id="@+id/widget_flame"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="0 this week"
-            android:textColor="#FFFFFF"
-            android:textSize="13sp" />
+            android:text="🔥"
+            android:textSize="26sp" />
 
         <TextView
             android:id="@+id/widget_streak"
-            android:layout_width="0dp"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:gravity="center"
-            android:text="0 day streak"
+            android:layout_marginStart="6dp"
+            android:text="0 days"
             android:textColor="#FFFFFF"
-            android:textSize="13sp" />
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/widget_streak_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:text="streak"
+            android:textColor="#D6EAF3"
+            android:textSize="12sp" />
 
         <TextView
             android:id="@+id/widget_due"
@@ -73,8 +120,9 @@
             android:layout_weight="1"
             android:gravity="end"
             android:text="0 due"
-            android:textColor="#FFFFFF"
-            android:textSize="13sp" />
+            android:textColor="#82C3D5"
+            android:textSize="12sp"
+            android:textStyle="bold" />
     </LinearLayout>
 
     <Button

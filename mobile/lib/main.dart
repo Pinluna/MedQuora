@@ -22,10 +22,10 @@ class MedQuoraApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFFC66B45),
-          surface: const Color(0xFFFAF5EF),
+          seedColor: const Color(0xFF0F7C93),
+          surface: const Color(0xFFF3F7FA),
         ),
-        scaffoldBackgroundColor: const Color(0xFFFAF5EF),
+        scaffoldBackgroundColor: const Color(0xFFF3F7FA),
         useMaterial3: true,
       ),
       home: const StudyAppPage(),
@@ -42,12 +42,14 @@ class StudyAppPage extends StatefulWidget {
 
 class _StudyAppPageState extends State<StudyAppPage> {
   static const _widgetChannel = MethodChannel('com.medquora/widget');
+  static const _browserChannel = MethodChannel('com.medquora/browser');
   late final WebViewController _controller;
   bool _isLoading = true;
   bool _pageLoaded = false;
   bool _pendingWidgetOpen = false;
   DateTime? _lastBackPress;
   String? _loadError;
+  double _systemTextScale = 1;
 
   @override
   void initState() {
@@ -57,12 +59,25 @@ class _StudyAppPageState extends State<StudyAppPage> {
     unawaited(_initializeWebView());
   }
 
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final scale = MediaQuery.textScalerOf(context).scale(16) / 16;
+    if ((scale - _systemTextScale).abs() < 0.01) return;
+    _systemTextScale = scale;
+    unawaited(_sendSystemTextScale());
+  }
+
   Future<void> _initializeWebView() async {
     await _controller.setJavaScriptMode(JavaScriptMode.unrestricted);
-    await _controller.setBackgroundColor(const Color(0xFFFAF5EF));
+    await _controller.setBackgroundColor(const Color(0xFFF3F7FA));
     await _controller.addJavaScriptChannel(
       'MedQuoraWidget',
       onMessageReceived: _handleWidgetMessage,
+    );
+    await _controller.addJavaScriptChannel(
+      'MedQuoraNative',
+      onMessageReceived: _handleNativeMessage,
     );
     await _controller.setNavigationDelegate(
       NavigationDelegate(
@@ -74,6 +89,7 @@ class _StudyAppPageState extends State<StudyAppPage> {
             _pageLoaded = true;
           });
           unawaited(_openPendingWidgetAction());
+          unawaited(_sendSystemTextScale());
         },
         onWebResourceError: (error) {
           if (error.isForMainFrame == false || !mounted) return;
@@ -95,6 +111,39 @@ class _StudyAppPageState extends State<StudyAppPage> {
     } on FormatException catch (error) {
       debugPrint('Invalid MedQuora widget update: $error');
     }
+  }
+
+  void _handleNativeMessage(JavaScriptMessage message) {
+    try {
+      final data = jsonDecode(message.message);
+      if (data is! Map<String, dynamic>) return;
+      if (data['type'] == 'openUrl' && data['url'] is String) {
+        unawaited(_openExternalUrl(data['url'] as String));
+      }
+    } on FormatException catch (error) {
+      debugPrint('Invalid MedQuora native request: $error');
+    }
+  }
+
+  Future<void> _openExternalUrl(String url) async {
+    try {
+      final opened = await _browserChannel.invokeMethod<bool>('openUrl', url);
+      if (opened == true) return;
+      throw PlatformException(code: 'NO_BROWSER', message: 'No browser responded.');
+    } on PlatformException catch (error) {
+      final message = error.code == 'NO_BROWSER'
+          ? 'No browser is available to open the MedQuora releases page.'
+          : 'The releases page could not be opened. Try again.';
+      await _controller.runJavaScript('showToast(${jsonEncode(message)});');
+    }
+  }
+
+  Future<void> _sendSystemTextScale() async {
+    if (!_pageLoaded) return;
+    final scale = _systemTextScale.toStringAsFixed(3);
+    await _controller.runJavaScript(
+      'window.setMedQuoraSystemTextScale?.($scale);',
+    );
   }
 
   Future<void> _handleNativeCall(MethodCall call) async {
@@ -169,12 +218,12 @@ class _StudyAppPageState extends State<StudyAppPage> {
               if (_isLoading && _loadError == null)
                 const Center(
                   child: CircularProgressIndicator(
-                    color: Color(0xFFC66B45),
+                    color: Color(0xFF0F7C93),
                   ),
                 ),
               if (_loadError case final error?)
                 ColoredBox(
-                  color: const Color(0xFFFAF5EF),
+                  color: const Color(0xFFF3F7FA),
                   child: Center(
                     child: Padding(
                       padding: const EdgeInsets.all(28),
@@ -183,14 +232,14 @@ class _StudyAppPageState extends State<StudyAppPage> {
                         children: [
                           const Icon(
                             Icons.wifi_off_rounded,
-                            color: Color(0xFFC66B45),
+                            color: Color(0xFF0F7C93),
                             size: 40,
                           ),
                           const SizedBox(height: 16),
                           const Text(
                             'MedQuora could not open',
                             style: TextStyle(
-                              color: Color(0xFF352A24),
+                              color: Color(0xFF1B2A36),
                               fontSize: 20,
                               fontWeight: FontWeight.w700,
                             ),
@@ -200,7 +249,7 @@ class _StudyAppPageState extends State<StudyAppPage> {
                             error,
                             textAlign: TextAlign.center,
                             style: const TextStyle(
-                              color: Color(0xFF806B5F),
+                              color: Color(0xFF5B7485),
                               fontSize: 15,
                             ),
                           ),

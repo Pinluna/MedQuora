@@ -21,7 +21,7 @@
     </style>
     <style name="WidgetConfigTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
         <item name="android:windowActionModeOverlay">true</item>
-        <item name="android:colorAccent">#287C76</item>
+        <item name="android:colorAccent">#0F7C93</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:statusBarColor">#F5F7F8</item>
     </style>

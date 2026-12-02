@@ -22,9 +22,11 @@ const courses = [
 
 const STORAGE_KEY = "dosepath-study-state-v2";
 const RELEASES_URL = "https://github.com/Pinluna/MedQuora/releases";
+const MEDIUM_FONT_SCALE = 1.12;
 const WEEKLY_GOAL = 20;
-const BOARD_EXAM_QUESTION_COUNT = 60;
-const BOARD_EXAM_MINUTES = 60;
+const BOARD_EXAM_QUESTION_COUNT = 150;
+const BOARD_EXAM_MINUTES = 150;
+const BOARD_EXAM_YES_NO_TARGET = 30;
 const BOARD_EXAMS = {
   "paper-1": {
     label: "PAPER 1",
@@ -62,9 +64,17 @@ const browsePathsButton = document.querySelector("#browse-paths");
 const stageGrid = document.querySelector("#stage-grid");
 const syllabusCount = document.querySelector("#syllabus-count");
 const syllabusReferences = document.querySelector("#syllabus-references");
+const stageDialog = document.querySelector("#stage-dialog");
+const stageDialogTitle = document.querySelector("#stage-dialog-title");
+const stageDialogSubtitle = document.querySelector("#stage-dialog-subtitle");
+const stageDialogContent = document.querySelector("#stage-dialog-content");
+const stageBackButton = document.querySelector("#stage-back");
+const displaySizeSelect = document.querySelector("#display-size");
 
-const emptyStateData = { attempts: [], reviews: {}, history: [], region: "global" };
+const emptyStateData = { attempts: [], reviews: {}, history: [], region: "global", displaySize: "medium" };
 let state = loadState();
+let systemTextScale = 1;
+let activeStageId = null;
 let sessionQueue = [];
 let sessionIndex = 0;
 let currentQuestion = null;
@@ -87,6 +97,7 @@ function loadState() {
       reviews: saved.reviews && typeof saved.reviews === "object" ? saved.reviews : {},
       history: Array.isArray(saved.history) ? saved.history : [],
       region: typeof saved.region === "string" ? saved.region : "global",
+      displaySize: saved.displaySize === "system" ? "system" : "medium",
     };
   } catch {
     showToast("Saved progress could not be read. A new local profile is ready.");
@@ -109,6 +120,34 @@ function showToast(message) {
   toast.classList.add("visible");
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => toast.classList.remove("visible"), 3200);
+}
+
+function applyDisplaySize() {
+  const scale = state.displaySize === "system" ? systemTextScale : MEDIUM_FONT_SCALE;
+  document.documentElement.style.setProperty("--font-scale", String(scale));
+  if (displaySizeSelect && displaySizeSelect.value !== state.displaySize) {
+    displaySizeSelect.value = state.displaySize;
+  }
+}
+
+window.setMedQuoraSystemTextScale = function setMedQuoraSystemTextScale(scale) {
+  const parsed = Number(scale);
+  systemTextScale = Number.isFinite(parsed) && parsed > 0
+    ? Math.min(2, Math.max(0.85, parsed))
+    : 1;
+  applyDisplaySize();
+};
+
+function postNativeMessage(payload) {
+  if (!window.MedQuoraNative?.postMessage) return false;
+  window.MedQuoraNative.postMessage(JSON.stringify(payload));
+  return true;
+}
+
+function openExternalUrl(url) {
+  if (postNativeMessage({ type: "openUrl", url })) return;
+  const opened = window.open(url, "_blank", "noopener,noreferrer");
+  if (!opened) showToast("The releases page could not be opened on this device.");
 }
 
 function formatDate(date) {
@@ -163,28 +202,65 @@ function getPaperQuestions(paper) {
   return questions.filter((question) => question.paper === paper);
 }
 
-function getBoardExamQueue(paper) {
-  const config = BOARD_EXAMS[paper];
-  const candidates = getUnansweredQuestions(getPaperQuestions(paper));
-  if (candidates.length < BOARD_EXAM_QUESTION_COUNT) return [];
-  const buckets = config.topics.map((topic) =>
+const YES_NO_LABELS = new Set(["yes", "no", "true", "false"]);
+
+function isYesNoQuestion(question) {
+  if (["yes-no", "yesno", "true-false", "boolean"].includes(question.type)) return true;
+  const labels = (question.options || [])
+    .map((option) => String(option?.[1] ?? "").trim().toLowerCase());
+  const unique = [...new Set(labels)];
+  return unique.length === 2 && unique.every((label) => YES_NO_LABELS.has(label));
+}
+
+function shuffleQuestions(items) {
+  const shuffled = [...items];
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const swap = Math.floor(Math.random() * (index + 1));
+    [shuffled[index], shuffled[swap]] = [shuffled[swap], shuffled[index]];
+  }
+  return shuffled;
+}
+
+function buildBalancedQueue(candidates, topics, targetCount) {
+  const buckets = topics.map((topic) =>
     getWeakQuestionOrder(candidates.filter((question) => question.examTopic === topic)),
   );
   const queue = [];
-  let index = 0;
-  while (queue.length < BOARD_EXAM_QUESTION_COUNT) {
+  while (queue.length < targetCount) {
     let added = false;
     for (const bucket of buckets) {
       if (!bucket.length) continue;
       queue.push(bucket.shift());
       added = true;
-      if (queue.length === BOARD_EXAM_QUESTION_COUNT) break;
+      if (queue.length === targetCount) break;
     }
     if (!added) break;
-    index += 1;
-    if (index > BOARD_EXAM_QUESTION_COUNT * 2) break;
+  }
+  if (queue.length < targetCount) {
+    const selected = new Set(queue.map((question) => question.id));
+    for (const question of getWeakQuestionOrder(candidates)) {
+      if (selected.has(question.id)) continue;
+      queue.push(question);
+      selected.add(question.id);
+      if (queue.length === targetCount) break;
+    }
   }
   return queue;
+}
+
+function getBoardExamQueue(paper) {
+  const config = BOARD_EXAMS[paper];
+  const candidates = getUnansweredQuestions(getPaperQuestions(paper));
+  if (candidates.length < BOARD_EXAM_QUESTION_COUNT) return [];
+
+  const yesNoCandidates = candidates.filter(isYesNoQuestion);
+  const standardCandidates = candidates.filter((question) => !isYesNoQuestion(question));
+  const yesNoCount = Math.min(BOARD_EXAM_YES_NO_TARGET, yesNoCandidates.length);
+  const standardCount = BOARD_EXAM_QUESTION_COUNT - yesNoCount;
+
+  const standardQueue = buildBalancedQueue(standardCandidates, config.topics, standardCount);
+  const yesNoQueue = buildBalancedQueue(yesNoCandidates, config.topics, yesNoCount);
+  return shuffleQuestions([...standardQueue, ...yesNoQueue]);
 }
 
 function isBoardSession() {
@@ -238,9 +314,9 @@ function renderBoardExams() {
       <article class="exam-card">
         <div class="exam-card-top">
           <strong class="exam-year">${config.label}</strong>
-          <span class="exam-status">60 QUESTIONS · 60 MIN</span>
+          <span class="exam-status">${BOARD_EXAM_QUESTION_COUNT} QUESTIONS · ${BOARD_EXAM_MINUTES} MIN</span>
         </div>
-        <p>${config.title} using only ${config.topics.join(", ")} questions.</p>
+        <p>${config.title} using only ${config.topics.join(", ")} questions. Yes/No items are mixed in when available.</p>
         <div class="exam-card-meta"><span>${remaining} of ${pool.length} unseen</span><span>${config.topics.length} topics</span></div>
         ${ready
           ? `<button class="button button-soft" type="button" data-start-board-exam="${paper}">Start ${config.label} simulation <span>→</span></button>`
@@ -280,6 +356,14 @@ function focusButton(pool, focus, label, className = "subtopic-button") {
   `;
 }
 
+function getStageQuestions(stageId) {
+  return questions.filter((question) => question.stage === stageId);
+}
+
+function getStagePaperQuestions(stageId, paper) {
+  return getStageQuestions(stageId).filter((question) => question.paperTitle === paper.title);
+}
+
 function renderSyllabus() {
   if (!stageGrid) return;
   const totalFoci = syllabus.stages.reduce((total, stage) =>
@@ -289,50 +373,82 @@ function renderSyllabus() {
   syllabusReferences.innerHTML = syllabus.references.map((reference) =>
     `<li>${escapeHtml(reference)}</li>`).join("");
   stageGrid.innerHTML = syllabus.stages.map((stage) => {
-    const stageQuestions = questions.filter((question) => question.stage === stage.id);
+    const stageQuestions = getStageQuestions(stage.id);
+    const unseen = getUnansweredQuestions(stageQuestions).length;
+    const subjectCount = stage.papers.reduce((sum, paper) => sum + paper.subjects.length, 0);
     return `
-      <article class="stage-card">
-        <div class="stage-card-head">
-          <div>
-            <span class="stage-kicker">${escapeHtml(stage.title)}</span>
-            <h3>${escapeHtml(stage.subtitle)}</h3>
-          </div>
-          <span class="stage-count">${stageQuestions.length} questions</span>
-        </div>
-        <div class="stage-papers">
-          ${stage.papers.map((paper) => `
-            <section class="syllabus-paper">
-              <h4>${escapeHtml(paper.title)}</h4>
-              <div class="syllabus-subjects">
-                ${paper.subjects.map((subject) => {
-                  const subjectPool = getSubjectQuestions(subject.id);
-                  return `
-                    <details class="subject-details">
-                      <summary><span>${escapeHtml(subject.letter)}.</span> ${escapeHtml(subject.title)} <small>${subjectPool.length}</small></summary>
-                      <div class="subject-focus-list">
-                        ${focusButton(subjectPool, {
-                          id: subject.id,
-                          label: `${stage.title} · ${subject.letter}. ${subject.title}`,
-                          subjectId: subject.id,
-                          stage: stage.id,
-                        }, "Practice whole subject", "subject-button")}
-                        ${subject.subtopics.map((subtopic) => focusButton(getFocusQuestions(subtopic.id), {
-                          id: subtopic.id,
-                          label: subtopic.label,
-                          subjectId: subject.id,
-                          stage: stage.id,
-                        }, subtopic.label)).join("")}
-                      </div>
-                    </details>
-                  `;
-                }).join("")}
-              </div>
-            </section>
-          `).join("")}
-        </div>
-      </article>
+      <button class="stage-tile" type="button" data-open-stage="${escapeHtml(stage.id)}">
+        <span class="stage-tile-top">
+          <span class="stage-kicker">${escapeHtml(stage.title)} PRACTICE</span>
+          <span class="stage-count">${unseen} unseen</span>
+        </span>
+        <strong>${escapeHtml(stage.subtitle)}</strong>
+        <span class="stage-tile-meta">${stage.papers.length} papers · ${subjectCount} subjects · ${stageQuestions.length} questions</span>
+        <span class="stage-tile-action">Open papers <span aria-hidden="true">→</span></span>
+      </button>
     `;
   }).join("");
+}
+
+function showStagePapers(stage) {
+  if (!stageDialog) return;
+  activeStageId = stage.id;
+  stageDialog.dataset.view = "papers";
+  stageDialogTitle.textContent = `${stage.title} practice`;
+  stageDialogSubtitle.textContent = stage.subtitle;
+  stageBackButton.hidden = true;
+  stageDialogContent.innerHTML = stage.papers.map((paper) => {
+    const pool = getStagePaperQuestions(stage.id, paper);
+    const unseen = getUnansweredQuestions(pool).length;
+    const subjectCount = paper.subjects.length;
+    return `
+      <button class="stage-paper-card" type="button" data-open-stage-paper="${escapeHtml(paper.id)}">
+        <span class="stage-paper-kicker">${escapeHtml(paper.title.split(":")[0])}</span>
+        <strong>${escapeHtml(paper.title.split(":").slice(1).join(":").trim() || paper.title)}</strong>
+        <span class="stage-paper-meta">${subjectCount} subjects · ${pool.length} questions · ${unseen} unseen</span>
+        <span class="stage-tile-action">Open subtopics <span aria-hidden="true">→</span></span>
+      </button>
+    `;
+  }).join("");
+  if (!stageDialog.open) stageDialog.showModal();
+}
+
+function showStagePaper(stage, paper) {
+  if (!stageDialog) return;
+  stageDialog.dataset.view = "paper";
+  stageDialogTitle.textContent = paper.title;
+  stageDialogSubtitle.textContent = `${stage.title} · ${paper.subjects.length} subjects ready for practice`;
+  stageBackButton.hidden = false;
+  stageDialogContent.innerHTML = paper.subjects.map((subject) => {
+    const subjectPool = getSubjectQuestions(subject.id);
+    return `
+      <section class="dialog-subject">
+        <h4><span>${escapeHtml(subject.letter)}.</span> ${escapeHtml(subject.title)} <small>${subjectPool.length} questions</small></h4>
+        <div class="subject-focus-list">
+          ${focusButton(subjectPool, {
+            id: subject.id,
+            label: `${stage.title} · ${subject.letter}. ${subject.title}`,
+            subjectId: subject.id,
+            stage: stage.id,
+          }, "Practice whole subject", "subject-button")}
+          ${subject.subtopics.map((subtopic) => focusButton(getFocusQuestions(subtopic.id), {
+            id: subtopic.id,
+            label: subtopic.label,
+            subjectId: subject.id,
+            stage: stage.id,
+          }, subtopic.label)).join("")}
+        </div>
+      </section>
+    `;
+  }).join("");
+}
+
+function openStageDialog(stageId) {
+  const stage = syllabus.stages.find((item) => item.id === stageId);
+  if (!stage) return;
+  showStagePapers(stage);
+  setActiveNavigation("stages");
+  closeSidebar();
 }
 
 function currentStreak() {
@@ -412,6 +528,7 @@ function renderDashboard() {
     streak,
     accuracy: accuracy === "—" ? 0 : accuracy,
     weeklyProgress: thisWeek.length,
+    weeklyGoal: WEEKLY_GOAL,
     total: state.attempts.length,
   }));
 }
@@ -758,6 +875,15 @@ studyRegion.addEventListener("change", () => {
   saveState();
   showToast("Study region saved. Sample content remains globally focused.");
 });
+applyDisplaySize();
+displaySizeSelect?.addEventListener("change", () => {
+  state.displaySize = displaySizeSelect.value === "system" ? "system" : "medium";
+  saveState();
+  applyDisplaySize();
+  showToast(state.displaySize === "system"
+    ? "Display size now follows your device settings."
+    : "Display size set to universal medium.");
+});
 searchInput.addEventListener("input", () => renderCourses(searchInput.value));
 renderDashboard();
 
@@ -772,12 +898,16 @@ notificationButton.addEventListener("click", () => {
 });
 
 document.querySelector("#check-update")?.addEventListener("click", () => {
-  try {
-    const opened = window.open(RELEASES_URL, "_blank", "noopener,noreferrer");
-    if (!opened) window.location.href = RELEASES_URL;
-  } catch {
-    window.location.href = RELEASES_URL;
-  }
+  openExternalUrl(RELEASES_URL);
+});
+
+stageBackButton?.addEventListener("click", () => {
+  const stage = syllabus.stages.find((item) => item.id === activeStageId);
+  if (stage) showStagePapers(stage);
+});
+
+stageDialog?.addEventListener("close", () => {
+  activeStageId = null;
 });
 
 browsePathsButton.addEventListener("click", (event) => {
@@ -870,6 +1000,22 @@ document.addEventListener("click", (event) => {
     return;
   }
 
+  const stageTrigger = event.target.closest("[data-open-stage]");
+  if (stageTrigger) {
+    event.preventDefault();
+    openStageDialog(stageTrigger.dataset.openStage);
+    return;
+  }
+
+  const stagePaperTrigger = event.target.closest("[data-open-stage-paper]");
+  if (stagePaperTrigger) {
+    event.preventDefault();
+    const stage = syllabus.stages.find((item) => item.id === activeStageId);
+    const paper = stage?.papers.find((item) => item.id === stagePaperTrigger.dataset.openStagePaper);
+    if (stage && paper) showStagePaper(stage, paper);
+    return;
+  }
+
   const focusTrigger = event.target.closest("[data-focus-path]");
   if (focusTrigger) {
     event.preventDefault();
@@ -883,6 +1029,7 @@ document.addEventListener("click", (event) => {
       subjectId,
       stage: focusTrigger.dataset.focusStage,
     });
+    if (stageDialog?.open) stageDialog.close();
     return;
   }
 
