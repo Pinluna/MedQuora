@@ -544,12 +544,15 @@ function renderQuestion() {
       ? `${sessionFocus.label} · ${question.topic}`
       : question.topic;
   document.querySelector("#question-prompt").textContent = question.prompt;
+  const isMulti = Array.isArray(question.answer);
   answerOptions.innerHTML = `
-    <legend class="sr-only">Choose one answer</legend>
+    <legend class="sr-only">${isMulti ? "Choose all correct answers" : "Choose one answer"}</legend>
+    ${isMulti ? '<p class="multi-hint" style="margin:0 0 10px;color:#52606d;font-size:0.92rem;">Select all that apply.</p>' : ''}
     ${question.options.map(([value, label], index) => `
       <label class="answer-option">
-        <input type="radio" name="answer" value="${value}">
-        <span class="radio-mark"></span><span>${label}</span><kbd>${String.fromCharCode(65 + index)}</kbd>
+        <input type="${isMulti ? "checkbox" : "radio"}" name="answer" value="${value}">
+        <span class="option-marker">${String.fromCharCode(65 + index)}</span>
+        <span class="option-text">${label}</span>
       </label>
     `).join("")}
   `;
@@ -574,7 +577,9 @@ function openQuestion() {
     ? "BOARD EXAMINATION"
     : sessionFocus
       ? "FOCUSED SYLLABUS PRACTICE"
-      : "QUICK PRACTICE";
+      : sessionMode === "multi"
+        ? "MULTIPLE-ANSWER PRACTICE"
+        : "QUICK PRACTICE";
   examTimerDisplay.hidden = !isBoardSession();
   if (!practiceDialog.open) practiceDialog.showModal();
 }
@@ -593,13 +598,13 @@ function updateExamTimer() {
 function expireBoardSession() {
   clearInterval(examTimer);
   examDeadline = null;
-  const selected = answerForm.querySelector('input[name="answer"]:checked');
-  if (sessionIndex < sessionQueue.length && selected) {
+  const selectedValue = getSelectedAnswerValue();
+  if (sessionIndex < sessionQueue.length && selectedValue != null && !(Array.isArray(selectedValue) && selectedValue.length === 0)) {
     answered = true;
-    showAnswerFeedback(selected.value, selected.value === currentQuestion.answer);
+    showAnswerFeedback(selectedValue, isAnswerCorrect(currentQuestion, selectedValue));
   }
   if (sessionIndex < sessionQueue.length) {
-    if (answered && selected) saveCurrentAttempt();
+    if (answered && selectedValue != null && !(Array.isArray(selectedValue) && selectedValue.length === 0)) saveCurrentAttempt();
     else recordAttempt(currentQuestion, null, false);
   }
   for (let index = sessionIndex + 1; index < sessionQueue.length; index += 1) {
@@ -627,9 +632,22 @@ function startSession(mode = "focused", courseKey = null) {
     ? getDueQuestions()
     : getUnansweredQuestions(allCandidates);
 
+  if (mode === "multi") {
+    const multiPool = allCandidates.filter((q) => Array.isArray(q.answer));
+    candidates = getUnansweredQuestions(multiPool);
+    if (!candidates.length) candidates = multiPool;
+  } else if (mode !== "board") {
+    // Keep multiple-answer questions in their dedicated practice mode.
+    candidates = candidates.filter((q) => !Array.isArray(q.answer));
+  }
+
   if (mode === "due" && candidates.length === 0) {
     showToast("Nothing is due yet. Starting a fresh practice session.");
-    candidates = getUnansweredQuestions(questions);
+    candidates = getUnansweredQuestions(questions).filter((q) => !Array.isArray(q.answer));
+  }
+  if (mode === "multi" && candidates.length === 0) {
+    showToast("No multiple-answer questions are available right now.");
+    return;
   }
   if (!candidates.length) {
     showToast("You have answered every available question in this bank. Reset the open bank to start again.");
@@ -665,19 +683,48 @@ function startFocusSession(pool, focus) {
   closeSidebar();
 }
 
+function normalizeAnswer(answer) {
+  return Array.isArray(answer) ? [...answer].sort() : [answer];
+}
+
+function isAnswerCorrect(question, selectedValue) {
+  const expected = normalizeAnswer(question.answer);
+  const selected = normalizeAnswer(selectedValue);
+  return expected.length === selected.length && expected.every((v, i) => v === selected[i]);
+}
+
+function getSelectedAnswerValue() {
+  const inputs = [...answerForm.querySelectorAll('input[name="answer"]:checked')];
+  if (!inputs.length) return null;
+  if (Array.isArray(currentQuestion.answer)) return inputs.map((i) => i.value);
+  return inputs[0].value;
+}
+
+function selectedValuesArray(selectedValue) {
+  if (selectedValue == null) return [];
+  return Array.isArray(selectedValue) ? selectedValue : [selectedValue];
+}
+
 function showAnswerFeedback(selectedValue, correct) {
-  const correctOption = currentQuestion.options.find(([value]) => value === currentQuestion.answer);
-  const selectedRationale = correct ? "" : ` ${currentQuestion.rationales[selectedValue] || ""}`;
+  const expected = normalizeAnswer(currentQuestion.answer);
+  const selected = selectedValuesArray(selectedValue);
+  const correctOptions = currentQuestion.options.filter(([value]) => expected.includes(value));
+  const correctLabels = correctOptions.map(([, label]) => label).join("; ");
+  const selectedRationales = selected
+    .map((v) => currentQuestion.rationales[v])
+    .filter(Boolean)
+    .join(" ");
+  const rationaleText = selectedRationales ? ` ${selectedRationales}` : "";
   answerFeedback.textContent = correct
     ? `Correct. ${currentQuestion.explanation}`
-    : `Not quite. The best answer is ${correctOption[1]}. ${currentQuestion.explanation}${selectedRationale}`;
+    : `Not quite. The best answer${correctOptions.length > 1 ? "s are" : " is"} ${correctLabels}. ${currentQuestion.explanation}${rationaleText}`;
   answerFeedback.hidden = false;
   answerFeedback.classList.toggle("wrong", !correct);
   answerOptions.querySelectorAll(".answer-option").forEach((option) => {
     const input = option.querySelector("input");
     input.disabled = true;
-    if (input.value === currentQuestion.answer) option.classList.add("correct");
-    if (input.value === selectedValue && !correct) option.classList.add("incorrect");
+    if (expected.includes(input.value)) option.classList.add("correct");
+    if (selected.includes(input.value) && !expected.includes(input.value)) option.classList.add("incorrect");
   });
   submitAnswer.innerHTML = sessionIndex === sessionQueue.length - 1
     ? `Finish session <span>→</span>`
@@ -711,8 +758,8 @@ function recordAttempt(question, selectedValue, correct) {
 }
 
 function saveCurrentAttempt() {
-  const selected = answerForm.querySelector('input[name="answer"]:checked');
-  if (!selected) {
+  const selectedValue = getSelectedAnswerValue();
+  if (selectedValue == null || (Array.isArray(selectedValue) && selectedValue.length === 0)) {
     showToast("Choose an answer before continuing.");
     return false;
   }
@@ -721,8 +768,8 @@ function saveCurrentAttempt() {
     return false;
   }
 
-  const correct = selected.value === currentQuestion.answer;
-  recordAttempt(currentQuestion, selected.value, correct);
+  const correct = isAnswerCorrect(currentQuestion, selectedValue);
+  recordAttempt(currentQuestion, selectedValue, correct);
   saveState();
   renderDashboard();
   return correct;
@@ -733,6 +780,7 @@ function sessionModeLabel(mode, paper, focus = null) {
   if (mode === "board") return `Board exam · ${BOARD_EXAMS[paper]?.label || paper}`;
   if (mode === "due") return "Due review";
   if (mode === "course") return "Course practice";
+  if (mode === "multi") return "Multiple-answer practice";
   return "Quick practice";
 }
 
@@ -756,14 +804,16 @@ function openReview({ title, summary, score, total, results }) {
     const question = result.question || questions.find((item) => item.id === result.questionId);
     if (!question) return "";
     const { selectedValue, correct } = result;
-    const correctOption = question.options.find(([value]) => value === question.answer);
-    const yourAnswer = selectedValue
-      ? question.options.find(([value]) => value === selectedValue)?.[1] || selectedValue
+    const expected = normalizeAnswer(question.answer);
+    const selected = selectedValuesArray(selectedValue);
+    const correctLabels = question.options.filter(([value]) => expected.includes(value)).map(([,label]) => label).join('; ');
+    const yourAnswer = selected.length
+      ? question.options.filter(([value]) => selected.includes(value)).map(([,label]) => label).join('; ') || selected.join(', ')
       : "Unanswered";
-    const status = selectedValue ? (correct ? "Correct" : "Incorrect") : "Unanswered";
-    const selectedRationale = selectedValue && selectedValue !== question.answer
-      ? question.rationales[selectedValue] || ""
-      : "";
+    const status = selected.length ? (correct ? "Correct" : "Incorrect") : "Unanswered";
+    const selectedRationale = selected
+      .filter((v) => !expected.includes(v))
+      .map((v) => question.rationales[v]).filter(Boolean).join(' ');
     const topic = result.paper && BOARD_EXAMS[result.paper] ? question.examTopic : question.topic;
     return `
       <article class="review-item ${correct ? "is-correct" : "is-incorrect"}">
@@ -774,7 +824,7 @@ function openReview({ title, summary, score, total, results }) {
         </div>
         <p class="review-prompt">${question.prompt}</p>
         <p class="review-choice"><span>Your answer</span><strong>${yourAnswer}</strong></p>
-        <p class="review-choice is-answer"><span>Correct answer</span><strong>${correctOption[1]}</strong></p>
+        <p class="review-choice is-answer"><span>Correct answer</span><strong>${correctLabels}</strong></p>
         <p class="review-explanation">${question.explanation}${selectedRationale ? ` ${selectedRationale}` : ""}</p>
       </article>
     `;
@@ -1053,13 +1103,13 @@ document.addEventListener("click", (event) => {
 answerForm.addEventListener("submit", (event) => {
   event.preventDefault();
   if (!answered) {
-    const selected = answerForm.querySelector('input[name="answer"]:checked');
-    if (!selected) {
-      showToast("Choose an answer first.");
+    const selectedValue = getSelectedAnswerValue();
+    if (selectedValue == null || (Array.isArray(selectedValue) && selectedValue.length === 0)) {
+      showToast(Array.isArray(currentQuestion?.answer) ? "Choose at least one answer first." : "Choose an answer first.");
       return;
     }
     answered = true;
-    showAnswerFeedback(selected.value, selected.value === currentQuestion.answer);
+    showAnswerFeedback(selectedValue, isAnswerCorrect(currentQuestion, selectedValue));
     return;
   }
   finishCurrentQuestion();
